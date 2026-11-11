@@ -1,0 +1,31 @@
+paper_expr_class,Pfefferle counterpart,method,n,predicted,agree_pct
+C3TagEx,Basal,Centroid,4,Basal 4,100.0
+C3TagEx,Basal,LogReg,4,LumB 3 / LumA 1,0.0
+Class14Ex,Normal-like,Centroid,6,LumA 4 / Basal 2,
+Class14Ex,Normal-like,LogReg,6,LumA 6,
+Class8Ex,none,Centroid,5,LumA 2 / Basal 2 / LumB 1,
+Class8Ex,none,LogReg,5,LumA 5,
+Claudin-lowEx,Claudin-low,Centroid,5,LumA 2 / LumB 2 / Her2 1,
+Claudin-lowEx,Claudin-low,LogReg,5,LumB 4 / LumA 1,
+Erbb2-likeEx,Her2,Centroid,11,LumA 8 / Her2 1 / LumB 1 / Basal 1,9.0
+Erbb2-likeEx,Her2,LogReg,11,LumA 10 / LumB 1,0.0
+MycEx,Basal or LumB,Centroid,13,LumB 5 / LumA 4 / Basal 4,69.0
+MycEx,Basal or LumB,LogReg,13,LumB 7 / LumA 6,54.0
+NeuEx,LumA,Centroid,9,LumA 4 / LumB 2 / Her2 2 / Basal 1,44.0
+NeuEx,LumA,LogReg,9,LumA 9,100.0
+Normal-likeEx,Normal-like,Centroid,10,LumA 10,
+Normal-likeEx,Normal-like,LogReg,10,LumA 10,
+PyMTEx,none,Centroid,5,LumB 3 / Basal 2,
+PyMTEx,none,LogReg,5,LumB 3 / LumA 2,
+Squamous-likeEx,none,Centroid,7,Basal 5 / Her2 1 / LumA 1,
+Squamous-likeEx,none,LogReg,7,LumA 6 / Basal 1,
+Stat1Ex,none,Centroid,7,Her2 4 / LumB 2 / LumA 1,
+Stat1Ex,none,LogReg,7,LumA 7,
+Wnt1-EarlyEx,none,Centroid,6,Basal 3 / LumA 3,
+Wnt1-EarlyEx,none,LogReg,6,LumA 6,
+Wnt1-LateEx,none,Centroid,2,LumA 2,
+Wnt1-LateEx,none,LogReg,2,LumA 2,
+p53null-LuminalEx,none,Centroid,4,Basal 3 / LumB 1,
+p53null-LuminalEx,none,LogReg,4,LumB 4,
+unassigned,none,Centroid,8,LumA 4 / LumB 2 / Basal 1 / Her2 1,
+unassigned,none,LogReg,8,LumA 7 / Basal 1,

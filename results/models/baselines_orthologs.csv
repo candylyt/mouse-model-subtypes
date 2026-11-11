@@ -1,0 +1,5 @@
+setting,macro_F1,auPR_LumA,auPR_LumB,auPR_Basal,auPR_Her2
+Centroid | TCGA test,0.81,0.974,0.805,0.989,0.863
+Centroid | METABRIC,0.757,0.922,0.774,0.952,0.763
+LogReg | TCGA test,0.875,0.987,0.911,0.997,0.881
+LogReg | METABRIC,0.766,0.947,0.815,0.96,0.783

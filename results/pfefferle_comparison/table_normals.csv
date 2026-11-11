@@ -1,0 +1,9 @@
+,Centroid confidence,LogReg confidence,Centroid pred,LogReg pred,model,platform
+GSM1046325,0.646,1.0,LumA,LumA,Normal Mammary,GPL4134
+GSM1046467,0.873,1.0,LumA,LumA,Normal Mammary,GPL4134
+GSM1046468,0.336,0.999,Her2,LumA,Normal Mammary,GPL4134
+GSM1046469,0.652,0.994,LumA,LumA,Normal Mammary,GPL10732
+GSM1046470,0.672,0.988,LumA,LumA,Normal Mammary,GPL10732
+GSM1046471,0.708,0.994,LumA,LumA,Normal Mammary,GPL10732
+GSM1046927,0.535,0.952,LumA,LumA,Mammary Normal Lactating,GPL10732
+GSM1046928,0.635,0.98,LumA,LumA,Mammary Normal Lactating,GPL10732

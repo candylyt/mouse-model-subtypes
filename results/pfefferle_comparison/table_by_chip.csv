@@ -1,0 +1,7 @@
+,Centroid,Centroid,Centroid,Centroid,LogReg,LogReg,LogReg,LogReg
+pred,Basal,Her2,LumB,LumA,Basal,Her2,LumB,LumA
+platform,,,,,,,,
+GPL10732,0,0,0,26,0,0,0,26
+GPL11383,13,9,4,9,2,0,5,28
+GPL2881,11,1,12,9,0,0,13,20
+GPL4134,4,0,3,1,0,0,4,4

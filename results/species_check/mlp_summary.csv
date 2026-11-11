@@ -1,0 +1,25 @@
+comparison,genes,input,n_class0,n_class1,AUROC_mean,AUROC_sd,bal_acc_mean,bal_acc_sd,median_epochs
+human vs mouse,"selected 2,011",log,803,102,1.0,0.0,1.0,0.0,12.0
+human vs mouse,"all 10,352",log,803,102,1.0,0.0,1.0,0.0,12.0
+human vs mouse,"selected 2,011",zscore_in_fold,803,102,0.976,0.047,0.912,0.071,17.0
+human vs mouse,"all 10,352",zscore_in_fold,803,102,0.929,0.111,0.823,0.104,15.0
+human vs mouse,"selected 2,011",rank,803,102,1.0,0.0,0.997,0.008,12.0
+human vs mouse,"all 10,352",rank,803,102,1.0,0.0,1.0,0.0,12.0
+human vs mouse,"selected 2,011",rank_then_zscore_in_fold,803,102,0.987,0.022,0.913,0.049,17.0
+human vs mouse,"all 10,352",rank_then_zscore_in_fold,803,102,0.95,0.099,0.836,0.074,15.0
+TCGA vs METABRIC,"selected 2,011",log,803,1608,1.0,0.0,1.0,0.0,12.0
+TCGA vs METABRIC,"all 10,352",log,803,1608,1.0,0.0,1.0,0.0,12.0
+TCGA vs METABRIC,"selected 2,011",zscore_in_fold,803,1608,0.997,0.002,0.97,0.009,26.0
+TCGA vs METABRIC,"all 10,352",zscore_in_fold,803,1608,0.998,0.002,0.977,0.008,20.0
+TCGA vs METABRIC,"selected 2,011",rank,803,1608,1.0,0.0,1.0,0.0,12.0
+TCGA vs METABRIC,"all 10,352",rank,803,1608,1.0,0.0,1.0,0.0,12.0
+TCGA vs METABRIC,"selected 2,011",rank_then_zscore_in_fold,803,1608,0.997,0.002,0.965,0.011,31.0
+TCGA vs METABRIC,"all 10,352",rank_then_zscore_in_fold,803,1608,0.998,0.002,0.974,0.012,18.0
+negative control (TCGA vs TCGA),"selected 2,011",log,701,102,0.505,0.062,0.502,0.053,13.0
+negative control (TCGA vs TCGA),"all 10,352",log,701,102,0.514,0.047,0.532,0.04,14.0
+negative control (TCGA vs TCGA),"selected 2,011",zscore_in_fold,701,102,0.504,0.064,0.495,0.051,13.0
+negative control (TCGA vs TCGA),"all 10,352",zscore_in_fold,701,102,0.523,0.076,0.517,0.066,12.0
+negative control (TCGA vs TCGA),"selected 2,011",rank,701,102,0.498,0.057,0.498,0.05,13.0
+negative control (TCGA vs TCGA),"all 10,352",rank,701,102,0.49,0.058,0.489,0.039,14.0
+negative control (TCGA vs TCGA),"selected 2,011",rank_then_zscore_in_fold,701,102,0.5,0.065,0.495,0.062,12.0
+negative control (TCGA vs TCGA),"all 10,352",rank_then_zscore_in_fold,701,102,0.516,0.075,0.51,0.063,12.0

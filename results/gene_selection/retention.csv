@@ -1,0 +1,13 @@
+ranking,n_genes,PAM50 kept (of 42),markers kept,top-500 subtype genes kept (%),barely expressed genes
+variance,250,7,"KRT14,ESR1,FOXA1",10.6,34
+variance,500,10,"KRT14,ESR1,FOXA1",18.2,94
+variance,1000,14,"KRT14,ESR1,FOXA1",29.2,230
+variance,2000,23,"KRT14,ESR1,FOXA1",42.8,461
+variance,5000,41,"KRT14,ESR1,FOXA1",79.6,1035
+variance,10352,42,"KRT14,ESR1,FOXA1",100.0,1607
+"variance, low-expressed removed",250,7,"KRT14,ESR1,FOXA1",11.0,0
+"variance, low-expressed removed",500,10,"KRT14,ESR1,FOXA1",18.4,0
+"variance, low-expressed removed",1000,17,"KRT14,ESR1,FOXA1",27.6,0
+"variance, low-expressed removed",2000,31,"KRT14,ESR1,FOXA1",42.8,0
+"variance, low-expressed removed",5000,42,"KRT14,ESR1,FOXA1",78.0,0
+"variance, low-expressed removed",8745,42,"KRT14,ESR1,FOXA1",90.8,0

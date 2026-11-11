@@ -1,0 +1,221 @@
+method,,model,zscore,rank
+Centroid,GSM1046307,p53-/-,LumB,Basal
+Centroid,GSM1046308,p53-/-,Basal,Basal
+Centroid,GSM1046309,p53-/-,Her2,Basal
+Centroid,GSM1046310,p53-/-,Basal,Basal
+Centroid,GSM1046311,p53-/-,Basal,Basal
+Centroid,GSM1046312,p53-/-,Basal,Basal
+Centroid,GSM1046313,p53-/-,Basal,Basal
+Centroid,GSM1046314,p18-/-,Basal,Basal
+Centroid,GSM1046315,p18-/-,LumA,Basal
+Centroid,GSM1046316,p18-/-,LumA,Basal
+Centroid,GSM1046317,p18-/-,LumA,Basal
+Centroid,GSM1046318,p18-/-,Her2,Basal
+Centroid,GSM1046319,p18-/-,LumB,Basal
+Centroid,GSM1046320,p18-/-,LumB,Basal
+Centroid,GSM1046321,p18-/-,Basal,Basal
+Centroid,GSM1046322,p18-/-,LumA,Basal
+Centroid,GSM1046323,"p53+/-, IR",LumA,Basal
+Centroid,GSM1046324,p53-/-,LumB,Basal
+Centroid,GSM1046325,Normal Mammary,LumA,Her2
+Centroid,GSM1046467,Normal Mammary,LumA,LumA
+Centroid,GSM1046468,Normal Mammary,Her2,Basal
+Centroid,GSM1046469,Normal Mammary,LumA,LumA
+Centroid,GSM1046470,Normal Mammary,LumA,LumA
+Centroid,GSM1046471,Normal Mammary,LumA,LumA
+Centroid,GSM1046472,C3 Tag,Basal,Basal
+Centroid,GSM1046473,C3 Tag,Basal,Basal
+Centroid,GSM1046474,C3 Tag,LumB,Basal
+Centroid,GSM1046475,C3 Tag,Basal,Basal
+Centroid,GSM1046476,C3 Tag,Basal,Basal
+Centroid,GSM1046477,MMTV Aib1,LumA,Basal
+Centroid,GSM1046478,MMTV Aib1,LumA,LumB
+Centroid,GSM1046479,MMTV Aib1,LumA,Basal
+Centroid,GSM1046480,MMTV Aib1,LumA,Her2
+Centroid,GSM1046481,MMTV Aib1,LumA,LumB
+Centroid,GSM1046482,MMTV Aib1,LumA,Basal
+Centroid,GSM1046483,MMTV Aib1,LumA,Basal
+Centroid,GSM1046484,MMTV Aib1,LumA,LumB
+Centroid,GSM1046485,MMTV Aib1,LumA,Basal
+Centroid,GSM1046486,MMTV FGF3,LumA,Basal
+Centroid,GSM1046487,MMTV FGF3,LumA,Basal
+Centroid,GSM1046488,MMTV FGF3,LumA,Basal
+Centroid,GSM1046489,MMTV FGF3,LumA,LumB
+Centroid,GSM1046490,MMTV FGF3,LumA,Her2
+Centroid,GSM1046491,MMTV HRAS,LumA,Basal
+Centroid,GSM1046492,MMTV HRAS,LumA,Basal
+Centroid,GSM1046493,MMTV HRAS,LumA,Basal
+Centroid,GSM1046494,MMTV HRAS,LumA,Her2
+Centroid,GSM1046495,MMTV HRAS,LumA,Basal
+Centroid,GSM1046496,MMTV HRAS,LumB,Basal
+Centroid,GSM1046497,MMTV HRAS,LumA,Basal
+Centroid,GSM1046498,MMTV HRAS,LumA,Basal
+Centroid,GSM1046700,MMTV Myc,LumB,Basal
+Centroid,GSM1046702,MMTV Myc,Basal,Basal
+Centroid,GSM1046704,MMTV Myc,LumB,Basal
+Centroid,GSM1046707,MMTV Myc,Basal,Basal
+Centroid,GSM1046710,MMTV Myc,Basal,Basal
+Centroid,GSM1046714,MMTV Neu,Basal,Basal
+Centroid,GSM1046717,MMTV Neu,LumA,LumA
+Centroid,GSM1046720,MMTV PyMT,LumB,Basal
+Centroid,GSM1046723,MMTV PyMT,LumA,Basal
+Centroid,GSM1046725,MMTV PyMT,Basal,Basal
+Centroid,GSM1046728,MMTV PyMT,LumB,Basal
+Centroid,GSM1046730,MMTV PyMT,LumB,Basal
+Centroid,GSM1046733,MMTV PyMT,LumB,Basal
+Centroid,GSM1046736,MMTV PyMT,Basal,Basal
+Centroid,GSM1046738,MMTV PyMT,LumA,Basal
+Centroid,GSM1046741,MMTV Wnt1,Basal,Basal
+Centroid,GSM1046744,MMTV Wnt1,LumA,Basal
+Centroid,GSM1046747,MMTV Wnt1,LumA,Basal
+Centroid,GSM1046749,MMTV Wnt1,Basal,Basal
+Centroid,GSM1046752,MMTV Wnt1,LumA,Her2
+Centroid,GSM1046755,MMTV Wnt1,LumA,LumB
+Centroid,GSM1046757,MMTV Neu,LumB,Basal
+Centroid,GSM1046761,MMTV Neu,Her2,Basal
+Centroid,GSM1046766,MMTV Neu,Her2,Basal
+Centroid,GSM1046769,MMTV Neu,LumA,Basal
+Centroid,GSM1046774,MMTV PyMT,Basal,Basal
+Centroid,GSM1046778,MMTV PyMT,Her2,Basal
+Centroid,GSM1046781,MMTV Wnt1,Basal,Basal
+Centroid,GSM1046784,MMTV Wnt1,LumA,Basal
+Centroid,GSM1046927,Mammary Normal Lactating,LumA,Her2
+Centroid,GSM1046928,Mammary Normal Lactating,LumA,Basal
+Centroid,GSM1046929,Wap Myc,LumB,Basal
+Centroid,GSM1046930,Wap Myc,Basal,Basal
+Centroid,GSM1046931,Wap Myc,LumB,Basal
+Centroid,GSM1046932,Wap Myc,LumB,Basal
+Centroid,GSM1046933,Wap Myc,Basal,Basal
+Centroid,GSM1046934,Wap Myc,LumB,Basal
+Centroid,GSM1046935,Wap Myc,LumA,LumA
+Centroid,GSM1046936,Wap Myc,LumA,LumA
+Centroid,GSM1046937,Rb,LumA,Basal
+Centroid,GSM1046938,PIK3CA,Basal,Basal
+Centroid,GSM1046939,PIK3CA,Basal,Basal
+Centroid,GSM1046940,PIK3CA,Basal,Basal
+Centroid,GSM1046941,PIK3CA,Her2,Basal
+Centroid,GSM1046942,PIK3CA,LumA,Basal
+Centroid,GSM1046943,PIK3CA,Basal,Basal
+Centroid,GSM1046944,PIK3CA,LumA,Basal
+Centroid,GSM1046945,PIK3CA,LumA,Basal
+Centroid,GSM1046946,PIK3CA,LumA,Basal
+Centroid,GSM1046947,PIK3CA,LumA,Basal
+Centroid,GSM1046948,PIK3CA,Basal,Basal
+Centroid,GSM1046949,PIK3CA,LumA,Basal
+Centroid,GSM1046950,STAT1-/-,LumB,Basal
+Centroid,GSM1046951,STAT1-/-,LumB,Basal
+Centroid,GSM1046952,STAT1-/-,Her2,Basal
+Centroid,GSM1046953,STAT1-/-,Her2,Basal
+Centroid,GSM1046954,STAT1-/-,Her2,Basal
+Centroid,GSM1046955,STAT1-/-,Her2,Her2
+Centroid,GSM1046956,STAT1-/-,LumA,Her2
+LogReg,GSM1046307,p53-/-,LumB,Her2
+LogReg,GSM1046308,p53-/-,LumA,Her2
+LogReg,GSM1046309,p53-/-,LumB,LumB
+LogReg,GSM1046310,p53-/-,LumB,Her2
+LogReg,GSM1046311,p53-/-,LumB,Her2
+LogReg,GSM1046312,p53-/-,LumB,Basal
+LogReg,GSM1046313,p53-/-,Basal,Basal
+LogReg,GSM1046314,p18-/-,LumA,Basal
+LogReg,GSM1046315,p18-/-,LumA,Her2
+LogReg,GSM1046316,p18-/-,LumA,Her2
+LogReg,GSM1046317,p18-/-,LumA,Her2
+LogReg,GSM1046318,p18-/-,LumA,Her2
+LogReg,GSM1046319,p18-/-,LumB,Her2
+LogReg,GSM1046320,p18-/-,LumA,Her2
+LogReg,GSM1046321,p18-/-,LumA,Her2
+LogReg,GSM1046322,p18-/-,LumA,Basal
+LogReg,GSM1046323,"p53+/-, IR",LumB,LumB
+LogReg,GSM1046324,p53-/-,LumB,LumB
+LogReg,GSM1046325,Normal Mammary,LumA,Her2
+LogReg,GSM1046467,Normal Mammary,LumA,LumA
+LogReg,GSM1046468,Normal Mammary,LumA,Her2
+LogReg,GSM1046469,Normal Mammary,LumA,LumA
+LogReg,GSM1046470,Normal Mammary,LumA,LumB
+LogReg,GSM1046471,Normal Mammary,LumA,LumA
+LogReg,GSM1046472,C3 Tag,LumA,Basal
+LogReg,GSM1046473,C3 Tag,LumB,Basal
+LogReg,GSM1046474,C3 Tag,LumB,LumB
+LogReg,GSM1046475,C3 Tag,LumB,Basal
+LogReg,GSM1046476,C3 Tag,LumB,Basal
+LogReg,GSM1046477,MMTV Aib1,LumA,LumB
+LogReg,GSM1046478,MMTV Aib1,LumA,LumA
+LogReg,GSM1046479,MMTV Aib1,LumA,Basal
+LogReg,GSM1046480,MMTV Aib1,LumA,Her2
+LogReg,GSM1046481,MMTV Aib1,LumA,LumA
+LogReg,GSM1046482,MMTV Aib1,LumA,LumB
+LogReg,GSM1046483,MMTV Aib1,LumA,LumA
+LogReg,GSM1046484,MMTV Aib1,LumA,LumB
+LogReg,GSM1046485,MMTV Aib1,LumA,LumB
+LogReg,GSM1046486,MMTV FGF3,LumA,LumB
+LogReg,GSM1046487,MMTV FGF3,LumA,Her2
+LogReg,GSM1046488,MMTV FGF3,LumA,Her2
+LogReg,GSM1046489,MMTV FGF3,LumA,LumB
+LogReg,GSM1046490,MMTV FGF3,LumA,Her2
+LogReg,GSM1046491,MMTV HRAS,LumA,LumA
+LogReg,GSM1046492,MMTV HRAS,LumA,LumA
+LogReg,GSM1046493,MMTV HRAS,LumA,Her2
+LogReg,GSM1046494,MMTV HRAS,LumA,Her2
+LogReg,GSM1046495,MMTV HRAS,LumA,Her2
+LogReg,GSM1046496,MMTV HRAS,LumA,Her2
+LogReg,GSM1046497,MMTV HRAS,LumA,Her2
+LogReg,GSM1046498,MMTV HRAS,LumA,Her2
+LogReg,GSM1046700,MMTV Myc,LumB,Her2
+LogReg,GSM1046702,MMTV Myc,LumA,Her2
+LogReg,GSM1046704,MMTV Myc,LumB,Her2
+LogReg,GSM1046707,MMTV Myc,LumA,Her2
+LogReg,GSM1046710,MMTV Myc,LumA,Basal
+LogReg,GSM1046714,MMTV Neu,LumA,Her2
+LogReg,GSM1046717,MMTV Neu,LumA,LumA
+LogReg,GSM1046720,MMTV PyMT,LumA,Her2
+LogReg,GSM1046723,MMTV PyMT,LumA,Her2
+LogReg,GSM1046725,MMTV PyMT,LumA,Her2
+LogReg,GSM1046728,MMTV PyMT,LumB,Her2
+LogReg,GSM1046730,MMTV PyMT,LumB,Her2
+LogReg,GSM1046733,MMTV PyMT,LumB,Her2
+LogReg,GSM1046736,MMTV PyMT,LumA,Her2
+LogReg,GSM1046738,MMTV PyMT,LumA,LumB
+LogReg,GSM1046741,MMTV Wnt1,LumA,Basal
+LogReg,GSM1046744,MMTV Wnt1,LumA,Her2
+LogReg,GSM1046747,MMTV Wnt1,LumA,Her2
+LogReg,GSM1046749,MMTV Wnt1,LumA,Basal
+LogReg,GSM1046752,MMTV Wnt1,LumA,Her2
+LogReg,GSM1046755,MMTV Wnt1,LumA,LumA
+LogReg,GSM1046757,MMTV Neu,LumA,Her2
+LogReg,GSM1046761,MMTV Neu,LumA,Her2
+LogReg,GSM1046766,MMTV Neu,LumA,Her2
+LogReg,GSM1046769,MMTV Neu,LumA,LumA
+LogReg,GSM1046774,MMTV PyMT,Basal,Basal
+LogReg,GSM1046778,MMTV PyMT,LumA,Her2
+LogReg,GSM1046781,MMTV Wnt1,LumA,Basal
+LogReg,GSM1046784,MMTV Wnt1,LumA,Basal
+LogReg,GSM1046927,Mammary Normal Lactating,LumA,LumB
+LogReg,GSM1046928,Mammary Normal Lactating,LumA,LumB
+LogReg,GSM1046929,Wap Myc,LumA,Basal
+LogReg,GSM1046930,Wap Myc,LumB,Her2
+LogReg,GSM1046931,Wap Myc,LumB,Her2
+LogReg,GSM1046932,Wap Myc,LumB,Her2
+LogReg,GSM1046933,Wap Myc,LumB,Her2
+LogReg,GSM1046934,Wap Myc,LumB,Her2
+LogReg,GSM1046935,Wap Myc,LumA,LumA
+LogReg,GSM1046936,Wap Myc,LumA,LumA
+LogReg,GSM1046937,Rb,LumA,LumA
+LogReg,GSM1046938,PIK3CA,LumA,Basal
+LogReg,GSM1046939,PIK3CA,LumA,Basal
+LogReg,GSM1046940,PIK3CA,LumA,Basal
+LogReg,GSM1046941,PIK3CA,LumA,Her2
+LogReg,GSM1046942,PIK3CA,LumA,Her2
+LogReg,GSM1046943,PIK3CA,LumA,Basal
+LogReg,GSM1046944,PIK3CA,LumA,Basal
+LogReg,GSM1046945,PIK3CA,LumA,LumA
+LogReg,GSM1046946,PIK3CA,LumA,LumA
+LogReg,GSM1046947,PIK3CA,LumA,LumA
+LogReg,GSM1046948,PIK3CA,LumA,Basal
+LogReg,GSM1046949,PIK3CA,LumA,LumA
+LogReg,GSM1046950,STAT1-/-,LumA,Her2
+LogReg,GSM1046951,STAT1-/-,LumA,Her2
+LogReg,GSM1046952,STAT1-/-,LumA,Her2
+LogReg,GSM1046953,STAT1-/-,LumA,Her2
+LogReg,GSM1046954,STAT1-/-,LumA,Her2
+LogReg,GSM1046955,STAT1-/-,LumA,Her2
+LogReg,GSM1046956,STAT1-/-,LumA,LumA

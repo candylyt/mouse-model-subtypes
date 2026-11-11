@@ -1,0 +1,17 @@
+comparison,genes,input,n_class0,n_class1,AUROC_mean,AUROC_sd,bal_acc_mean,bal_acc_sd
+human vs mouse,"selected 2,011",log,803,102,1.0,0.0,1.0,0.0
+human vs mouse,"all 10,352",log,803,102,1.0,0.0,1.0,0.0
+human vs mouse,"selected 2,011",zscore,803,102,0.097,0.045,0.394,0.037
+human vs mouse,"all 10,352",zscore,803,102,0.105,0.057,0.455,0.035
+human vs mouse,"selected 2,011",zscore_in_fold,803,102,0.5,0.0,0.5,0.0
+human vs mouse,"all 10,352",zscore_in_fold,803,102,0.5,0.0,0.5,0.0
+human vs mouse,"selected 2,011",rank,803,102,1.0,0.0,1.0,0.0
+human vs mouse,"all 10,352",rank,803,102,1.0,0.0,1.0,0.0
+TCGA vs METABRIC,"selected 2,011",log,803,1608,1.0,0.0,1.0,0.0
+TCGA vs METABRIC,"all 10,352",log,803,1608,1.0,0.0,1.0,0.0
+TCGA vs METABRIC,"selected 2,011",zscore,803,1608,0.124,0.008,0.211,0.012
+TCGA vs METABRIC,"all 10,352",zscore,803,1608,0.012,0.003,0.063,0.009
+TCGA vs METABRIC,"selected 2,011",zscore_in_fold,803,1608,0.5,0.0,0.5,0.0
+TCGA vs METABRIC,"all 10,352",zscore_in_fold,803,1608,0.5,0.0,0.5,0.0
+TCGA vs METABRIC,"selected 2,011",rank,803,1608,1.0,0.0,1.0,0.0
+TCGA vs METABRIC,"all 10,352",rank,803,1608,1.0,0.0,1.0,0.0

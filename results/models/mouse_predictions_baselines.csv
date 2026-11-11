@@ -1,0 +1,221 @@
+,model,tumor_or_normal,paper_expr_class,method,LumA,LumB,Basal,Her2,pred,confidence
+GSM1046307,p53-/-,tumor,p53null-LuminalEx,Centroid,0.026,0.388,0.298,0.288,LumB,0.388
+GSM1046308,p53-/-,tumor,Class14Ex,Centroid,0.068,0.244,0.468,0.219,Basal,0.468
+GSM1046309,p53-/-,tumor,Claudin-lowEx,Centroid,0.037,0.212,0.32,0.431,Her2,0.431
+GSM1046310,p53-/-,tumor,p53null-LuminalEx,Centroid,0.017,0.216,0.417,0.35,Basal,0.417
+GSM1046311,p53-/-,tumor,p53null-LuminalEx,Centroid,0.014,0.305,0.384,0.297,Basal,0.384
+GSM1046312,p53-/-,tumor,p53null-LuminalEx,Centroid,0.007,0.239,0.475,0.279,Basal,0.475
+GSM1046313,p53-/-,tumor,Squamous-likeEx,Centroid,0.022,0.109,0.664,0.205,Basal,0.664
+GSM1046314,p18-/-,tumor,Squamous-likeEx,Centroid,0.025,0.098,0.549,0.328,Basal,0.549
+GSM1046315,p18-/-,tumor,Normal-likeEx,Centroid,0.414,0.175,0.185,0.225,LumA,0.414
+GSM1046316,p18-/-,tumor,Erbb2-likeEx,Centroid,0.319,0.19,0.214,0.278,LumA,0.319
+GSM1046317,p18-/-,tumor,Erbb2-likeEx,Centroid,0.496,0.233,0.107,0.164,LumA,0.496
+GSM1046318,p18-/-,tumor,Erbb2-likeEx,Centroid,0.202,0.216,0.262,0.319,Her2,0.319
+GSM1046319,p18-/-,tumor,Erbb2-likeEx,Centroid,0.042,0.349,0.329,0.279,LumB,0.349
+GSM1046320,p18-/-,tumor,unassigned,Centroid,0.105,0.334,0.247,0.315,LumB,0.334
+GSM1046321,p18-/-,tumor,Erbb2-likeEx,Centroid,0.105,0.293,0.311,0.292,Basal,0.311
+GSM1046322,p18-/-,tumor,Normal-likeEx,Centroid,0.403,0.129,0.192,0.276,LumA,0.403
+GSM1046323,"p53+/-, IR",tumor,Claudin-lowEx,Centroid,0.319,0.278,0.186,0.216,LumA,0.319
+GSM1046324,p53-/-,tumor,Claudin-lowEx,Centroid,0.157,0.441,0.201,0.201,LumB,0.441
+GSM1046325,Normal Mammary,normal,Normal-likeEx,Centroid,0.646,0.098,0.086,0.17,LumA,0.646
+GSM1046467,Normal Mammary,normal,Normal-likeEx,Centroid,0.873,0.052,0.024,0.052,LumA,0.873
+GSM1046468,Normal Mammary,normal,Normal-likeEx,Centroid,0.319,0.159,0.185,0.336,Her2,0.336
+GSM1046469,Normal Mammary,normal,Normal-likeEx,Centroid,0.652,0.201,0.071,0.075,LumA,0.652
+GSM1046470,Normal Mammary,normal,Normal-likeEx,Centroid,0.672,0.188,0.068,0.073,LumA,0.672
+GSM1046471,Normal Mammary,normal,Normal-likeEx,Centroid,0.708,0.171,0.058,0.063,LumA,0.708
+GSM1046472,C3 Tag,tumor,C3TagEx,Centroid,0.085,0.16,0.482,0.273,Basal,0.482
+GSM1046473,C3 Tag,tumor,C3TagEx,Centroid,0.058,0.211,0.528,0.203,Basal,0.528
+GSM1046474,C3 Tag,tumor,Claudin-lowEx,Centroid,0.036,0.479,0.282,0.203,LumB,0.479
+GSM1046475,C3 Tag,tumor,C3TagEx,Centroid,0.043,0.278,0.42,0.259,Basal,0.42
+GSM1046476,C3 Tag,tumor,C3TagEx,Centroid,0.019,0.327,0.493,0.161,Basal,0.493
+GSM1046477,MMTV Aib1,tumor,Normal-likeEx,Centroid,0.615,0.19,0.08,0.114,LumA,0.615
+GSM1046478,MMTV Aib1,tumor,unassigned,Centroid,0.671,0.185,0.062,0.081,LumA,0.671
+GSM1046479,MMTV Aib1,tumor,MycEx,Centroid,0.653,0.177,0.073,0.097,LumA,0.653
+GSM1046480,MMTV Aib1,tumor,Claudin-lowEx,Centroid,0.634,0.167,0.088,0.111,LumA,0.634
+GSM1046481,MMTV Aib1,tumor,Erbb2-likeEx,Centroid,0.623,0.213,0.07,0.094,LumA,0.623
+GSM1046482,MMTV Aib1,tumor,Erbb2-likeEx,Centroid,0.636,0.193,0.078,0.094,LumA,0.636
+GSM1046483,MMTV Aib1,tumor,Erbb2-likeEx,Centroid,0.632,0.174,0.083,0.111,LumA,0.632
+GSM1046484,MMTV Aib1,tumor,Erbb2-likeEx,Centroid,0.642,0.211,0.062,0.085,LumA,0.642
+GSM1046485,MMTV Aib1,tumor,MycEx,Centroid,0.632,0.174,0.077,0.117,LumA,0.632
+GSM1046486,MMTV FGF3,tumor,Normal-likeEx,Centroid,0.652,0.192,0.067,0.089,LumA,0.652
+GSM1046487,MMTV FGF3,tumor,Normal-likeEx,Centroid,0.538,0.235,0.103,0.124,LumA,0.538
+GSM1046488,MMTV FGF3,tumor,Erbb2-likeEx,Centroid,0.552,0.187,0.114,0.146,LumA,0.552
+GSM1046489,MMTV FGF3,tumor,Erbb2-likeEx,Centroid,0.584,0.215,0.094,0.107,LumA,0.584
+GSM1046490,MMTV FGF3,tumor,Wnt1-LateEx,Centroid,0.591,0.192,0.078,0.138,LumA,0.591
+GSM1046491,MMTV HRAS,tumor,NeuEx,Centroid,0.58,0.184,0.109,0.126,LumA,0.58
+GSM1046492,MMTV HRAS,tumor,NeuEx,Centroid,0.569,0.179,0.115,0.137,LumA,0.569
+GSM1046493,MMTV HRAS,tumor,Class8Ex,Centroid,0.488,0.163,0.116,0.233,LumA,0.488
+GSM1046494,MMTV HRAS,tumor,unassigned,Centroid,0.531,0.217,0.091,0.161,LumA,0.531
+GSM1046495,MMTV HRAS,tumor,NeuEx,Centroid,0.47,0.188,0.141,0.201,LumA,0.47
+GSM1046496,MMTV HRAS,tumor,NeuEx,Centroid,0.185,0.346,0.161,0.308,LumB,0.346
+GSM1046497,MMTV HRAS,tumor,NeuEx,Centroid,0.347,0.245,0.166,0.243,LumA,0.347
+GSM1046498,MMTV HRAS,tumor,Class8Ex,Centroid,0.491,0.134,0.131,0.243,LumA,0.491
+GSM1046700,MMTV Myc,tumor,MycEx,Centroid,0.045,0.441,0.331,0.182,LumB,0.441
+GSM1046702,MMTV Myc,tumor,MycEx,Centroid,0.07,0.311,0.381,0.239,Basal,0.381
+GSM1046704,MMTV Myc,tumor,MycEx,Centroid,0.048,0.462,0.318,0.172,LumB,0.462
+GSM1046707,MMTV Myc,tumor,MycEx,Centroid,0.092,0.3,0.362,0.246,Basal,0.362
+GSM1046710,MMTV Myc,tumor,Class8Ex,Centroid,0.152,0.095,0.466,0.288,Basal,0.466
+GSM1046714,MMTV Neu,tumor,NeuEx,Centroid,0.097,0.333,0.34,0.23,Basal,0.34
+GSM1046717,MMTV Neu,tumor,Normal-likeEx,Centroid,0.686,0.158,0.061,0.094,LumA,0.686
+GSM1046720,MMTV PyMT,tumor,unassigned,Centroid,0.147,0.306,0.286,0.261,LumB,0.306
+GSM1046723,MMTV PyMT,tumor,unassigned,Centroid,0.282,0.209,0.246,0.263,LumA,0.282
+GSM1046725,MMTV PyMT,tumor,PyMTEx,Centroid,0.139,0.283,0.301,0.277,Basal,0.301
+GSM1046728,MMTV PyMT,tumor,PyMTEx,Centroid,0.106,0.399,0.256,0.239,LumB,0.399
+GSM1046730,MMTV PyMT,tumor,PyMTEx,Centroid,0.102,0.334,0.278,0.287,LumB,0.334
+GSM1046733,MMTV PyMT,tumor,PyMTEx,Centroid,0.116,0.415,0.241,0.227,LumB,0.415
+GSM1046736,MMTV PyMT,tumor,PyMTEx,Centroid,0.16,0.283,0.309,0.248,Basal,0.309
+GSM1046738,MMTV PyMT,tumor,unassigned,Centroid,0.645,0.156,0.074,0.125,LumA,0.645
+GSM1046741,MMTV Wnt1,tumor,Wnt1-EarlyEx,Centroid,0.147,0.219,0.421,0.213,Basal,0.421
+GSM1046744,MMTV Wnt1,tumor,Wnt1-EarlyEx,Centroid,0.578,0.206,0.088,0.128,LumA,0.578
+GSM1046747,MMTV Wnt1,tumor,Wnt1-LateEx,Centroid,0.472,0.218,0.123,0.188,LumA,0.472
+GSM1046749,MMTV Wnt1,tumor,Wnt1-EarlyEx,Centroid,0.192,0.205,0.428,0.175,Basal,0.428
+GSM1046752,MMTV Wnt1,tumor,Wnt1-EarlyEx,Centroid,0.593,0.185,0.078,0.145,LumA,0.593
+GSM1046755,MMTV Wnt1,tumor,Normal-likeEx,Centroid,0.484,0.254,0.128,0.134,LumA,0.484
+GSM1046757,MMTV Neu,tumor,NeuEx,Centroid,0.171,0.309,0.275,0.245,LumB,0.309
+GSM1046761,MMTV Neu,tumor,NeuEx,Centroid,0.184,0.272,0.27,0.275,Her2,0.275
+GSM1046766,MMTV Neu,tumor,NeuEx,Centroid,0.138,0.226,0.307,0.329,Her2,0.329
+GSM1046769,MMTV Neu,tumor,Normal-likeEx,Centroid,0.761,0.034,0.073,0.133,LumA,0.761
+GSM1046774,MMTV PyMT,tumor,unassigned,Centroid,0.069,0.182,0.459,0.289,Basal,0.459
+GSM1046778,MMTV PyMT,tumor,unassigned,Centroid,0.22,0.219,0.252,0.309,Her2,0.309
+GSM1046781,MMTV Wnt1,tumor,Wnt1-EarlyEx,Centroid,0.176,0.155,0.523,0.146,Basal,0.523
+GSM1046784,MMTV Wnt1,tumor,Wnt1-EarlyEx,Centroid,0.403,0.108,0.344,0.146,LumA,0.403
+GSM1046927,Mammary Normal Lactating,normal,Normal-likeEx,Centroid,0.535,0.221,0.087,0.157,LumA,0.535
+GSM1046928,Mammary Normal Lactating,normal,Normal-likeEx,Centroid,0.635,0.172,0.066,0.127,LumA,0.635
+GSM1046929,Wap Myc,tumor,Class8Ex,Centroid,0.2,0.325,0.265,0.211,LumB,0.325
+GSM1046930,Wap Myc,tumor,MycEx,Centroid,0.067,0.329,0.361,0.243,Basal,0.361
+GSM1046931,Wap Myc,tumor,MycEx,Centroid,0.033,0.36,0.337,0.27,LumB,0.36
+GSM1046932,Wap Myc,tumor,MycEx,Centroid,0.03,0.368,0.295,0.307,LumB,0.368
+GSM1046933,Wap Myc,tumor,MycEx,Centroid,0.038,0.308,0.396,0.257,Basal,0.396
+GSM1046934,Wap Myc,tumor,MycEx,Centroid,0.057,0.498,0.256,0.189,LumB,0.498
+GSM1046935,Wap Myc,tumor,MycEx,Centroid,0.65,0.171,0.075,0.105,LumA,0.65
+GSM1046936,Wap Myc,tumor,MycEx,Centroid,0.64,0.191,0.066,0.104,LumA,0.64
+GSM1046937,Rb,tumor,Normal-likeEx,Centroid,0.762,0.081,0.061,0.097,LumA,0.762
+GSM1046938,PIK3CA,tumor,Squamous-likeEx,Centroid,0.102,0.135,0.567,0.197,Basal,0.567
+GSM1046939,PIK3CA,tumor,Squamous-likeEx,Centroid,0.109,0.042,0.589,0.261,Basal,0.589
+GSM1046940,PIK3CA,tumor,Class8Ex,Centroid,0.139,0.101,0.533,0.227,Basal,0.533
+GSM1046941,PIK3CA,tumor,Squamous-likeEx,Centroid,0.344,0.04,0.256,0.359,Her2,0.359
+GSM1046942,PIK3CA,tumor,Normal-likeEx,Centroid,0.583,0.123,0.143,0.151,LumA,0.583
+GSM1046943,PIK3CA,tumor,Squamous-likeEx,Centroid,0.102,0.045,0.531,0.322,Basal,0.531
+GSM1046944,PIK3CA,tumor,Squamous-likeEx,Centroid,0.401,0.102,0.288,0.209,LumA,0.401
+GSM1046945,PIK3CA,tumor,Class14Ex,Centroid,0.841,0.03,0.063,0.066,LumA,0.841
+GSM1046946,PIK3CA,tumor,Class14Ex,Centroid,0.739,0.046,0.115,0.1,LumA,0.739
+GSM1046947,PIK3CA,tumor,Class14Ex,Centroid,0.745,0.04,0.134,0.081,LumA,0.745
+GSM1046948,PIK3CA,tumor,Class14Ex,Centroid,0.192,0.128,0.45,0.23,Basal,0.45
+GSM1046949,PIK3CA,tumor,Class14Ex,Centroid,0.673,0.075,0.159,0.093,LumA,0.673
+GSM1046950,STAT1-/-,tumor,Stat1Ex,Centroid,0.181,0.345,0.135,0.34,LumB,0.345
+GSM1046951,STAT1-/-,tumor,Stat1Ex,Centroid,0.109,0.464,0.16,0.266,LumB,0.464
+GSM1046952,STAT1-/-,tumor,Stat1Ex,Centroid,0.23,0.218,0.162,0.39,Her2,0.39
+GSM1046953,STAT1-/-,tumor,Stat1Ex,Centroid,0.077,0.236,0.22,0.467,Her2,0.467
+GSM1046954,STAT1-/-,tumor,Stat1Ex,Centroid,0.241,0.24,0.147,0.371,Her2,0.371
+GSM1046955,STAT1-/-,tumor,Stat1Ex,Centroid,0.166,0.202,0.134,0.498,Her2,0.498
+GSM1046956,STAT1-/-,tumor,Stat1Ex,Centroid,0.512,0.184,0.09,0.213,LumA,0.512
+GSM1046307,p53-/-,tumor,p53null-LuminalEx,LogReg,0.009,0.594,0.187,0.21,LumB,0.594
+GSM1046308,p53-/-,tumor,Class14Ex,LogReg,0.857,0.044,0.051,0.048,LumA,0.857
+GSM1046309,p53-/-,tumor,Claudin-lowEx,LogReg,0.0,0.99,0.005,0.005,LumB,0.99
+GSM1046310,p53-/-,tumor,p53null-LuminalEx,LogReg,0.021,0.519,0.206,0.254,LumB,0.519
+GSM1046311,p53-/-,tumor,p53null-LuminalEx,LogReg,0.031,0.819,0.097,0.053,LumB,0.819
+GSM1046312,p53-/-,tumor,p53null-LuminalEx,LogReg,0.0,0.707,0.203,0.091,LumB,0.707
+GSM1046313,p53-/-,tumor,Squamous-likeEx,LogReg,0.185,0.173,0.537,0.106,Basal,0.537
+GSM1046314,p18-/-,tumor,Squamous-likeEx,LogReg,0.674,0.008,0.261,0.057,LumA,0.674
+GSM1046315,p18-/-,tumor,Normal-likeEx,LogReg,0.999,0.0,0.0,0.0,LumA,0.999
+GSM1046316,p18-/-,tumor,Erbb2-likeEx,LogReg,0.995,0.003,0.001,0.001,LumA,0.995
+GSM1046317,p18-/-,tumor,Erbb2-likeEx,LogReg,0.987,0.012,0.001,0.0,LumA,0.987
+GSM1046318,p18-/-,tumor,Erbb2-likeEx,LogReg,0.891,0.1,0.006,0.003,LumA,0.891
+GSM1046319,p18-/-,tumor,Erbb2-likeEx,LogReg,0.228,0.675,0.068,0.028,LumB,0.675
+GSM1046320,p18-/-,tumor,unassigned,LogReg,0.943,0.034,0.011,0.012,LumA,0.943
+GSM1046321,p18-/-,tumor,Erbb2-likeEx,LogReg,0.808,0.143,0.037,0.012,LumA,0.808
+GSM1046322,p18-/-,tumor,Normal-likeEx,LogReg,0.99,0.008,0.001,0.0,LumA,0.99
+GSM1046323,"p53+/-, IR",tumor,Claudin-lowEx,LogReg,0.199,0.787,0.013,0.001,LumB,0.787
+GSM1046324,p53-/-,tumor,Claudin-lowEx,LogReg,0.171,0.815,0.013,0.001,LumB,0.815
+GSM1046325,Normal Mammary,normal,Normal-likeEx,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046467,Normal Mammary,normal,Normal-likeEx,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046468,Normal Mammary,normal,Normal-likeEx,LogReg,0.999,0.0,0.0,0.0,LumA,0.999
+GSM1046469,Normal Mammary,normal,Normal-likeEx,LogReg,0.994,0.005,0.0,0.0,LumA,0.994
+GSM1046470,Normal Mammary,normal,Normal-likeEx,LogReg,0.988,0.012,0.001,0.0,LumA,0.988
+GSM1046471,Normal Mammary,normal,Normal-likeEx,LogReg,0.994,0.005,0.001,0.0,LumA,0.994
+GSM1046472,C3 Tag,tumor,C3TagEx,LogReg,0.603,0.342,0.048,0.007,LumA,0.603
+GSM1046473,C3 Tag,tumor,C3TagEx,LogReg,0.031,0.811,0.154,0.005,LumB,0.811
+GSM1046474,C3 Tag,tumor,Claudin-lowEx,LogReg,0.001,0.991,0.007,0.001,LumB,0.991
+GSM1046475,C3 Tag,tumor,C3TagEx,LogReg,0.013,0.952,0.03,0.006,LumB,0.952
+GSM1046476,C3 Tag,tumor,C3TagEx,LogReg,0.005,0.927,0.062,0.006,LumB,0.927
+GSM1046477,MMTV Aib1,tumor,Normal-likeEx,LogReg,0.983,0.016,0.001,0.0,LumA,0.983
+GSM1046478,MMTV Aib1,tumor,unassigned,LogReg,0.998,0.002,0.0,0.0,LumA,0.998
+GSM1046479,MMTV Aib1,tumor,MycEx,LogReg,0.99,0.009,0.001,0.0,LumA,0.99
+GSM1046480,MMTV Aib1,tumor,Claudin-lowEx,LogReg,0.991,0.008,0.001,0.0,LumA,0.991
+GSM1046481,MMTV Aib1,tumor,Erbb2-likeEx,LogReg,0.997,0.003,0.0,0.0,LumA,0.997
+GSM1046482,MMTV Aib1,tumor,Erbb2-likeEx,LogReg,0.98,0.019,0.001,0.0,LumA,0.98
+GSM1046483,MMTV Aib1,tumor,Erbb2-likeEx,LogReg,0.996,0.004,0.0,0.0,LumA,0.996
+GSM1046484,MMTV Aib1,tumor,Erbb2-likeEx,LogReg,0.987,0.012,0.001,0.0,LumA,0.987
+GSM1046485,MMTV Aib1,tumor,MycEx,LogReg,0.969,0.029,0.001,0.0,LumA,0.969
+GSM1046486,MMTV FGF3,tumor,Normal-likeEx,LogReg,0.972,0.026,0.001,0.0,LumA,0.972
+GSM1046487,MMTV FGF3,tumor,Normal-likeEx,LogReg,0.961,0.037,0.002,0.0,LumA,0.961
+GSM1046488,MMTV FGF3,tumor,Erbb2-likeEx,LogReg,0.971,0.028,0.001,0.001,LumA,0.971
+GSM1046489,MMTV FGF3,tumor,Erbb2-likeEx,LogReg,0.995,0.004,0.001,0.0,LumA,0.995
+GSM1046490,MMTV FGF3,tumor,Wnt1-LateEx,LogReg,0.99,0.008,0.001,0.001,LumA,0.99
+GSM1046491,MMTV HRAS,tumor,NeuEx,LogReg,0.996,0.003,0.0,0.0,LumA,0.996
+GSM1046492,MMTV HRAS,tumor,NeuEx,LogReg,0.987,0.011,0.001,0.0,LumA,0.987
+GSM1046493,MMTV HRAS,tumor,Class8Ex,LogReg,0.998,0.001,0.0,0.001,LumA,0.998
+GSM1046494,MMTV HRAS,tumor,unassigned,LogReg,0.98,0.019,0.001,0.0,LumA,0.98
+GSM1046495,MMTV HRAS,tumor,NeuEx,LogReg,0.996,0.001,0.001,0.001,LumA,0.996
+GSM1046496,MMTV HRAS,tumor,NeuEx,LogReg,0.789,0.154,0.016,0.041,LumA,0.789
+GSM1046497,MMTV HRAS,tumor,NeuEx,LogReg,0.98,0.008,0.004,0.007,LumA,0.98
+GSM1046498,MMTV HRAS,tumor,Class8Ex,LogReg,0.999,0.001,0.0,0.0,LumA,0.999
+GSM1046700,MMTV Myc,tumor,MycEx,LogReg,0.296,0.502,0.1,0.101,LumB,0.502
+GSM1046702,MMTV Myc,tumor,MycEx,LogReg,0.927,0.043,0.022,0.009,LumA,0.927
+GSM1046704,MMTV Myc,tumor,MycEx,LogReg,0.162,0.655,0.094,0.09,LumB,0.655
+GSM1046707,MMTV Myc,tumor,MycEx,LogReg,0.8,0.125,0.052,0.022,LumA,0.8
+GSM1046710,MMTV Myc,tumor,Class8Ex,LogReg,0.994,0.0,0.005,0.001,LumA,0.994
+GSM1046714,MMTV Neu,tumor,NeuEx,LogReg,0.591,0.17,0.113,0.126,LumA,0.591
+GSM1046717,MMTV Neu,tumor,Normal-likeEx,LogReg,0.993,0.007,0.0,0.0,LumA,0.993
+GSM1046720,MMTV PyMT,tumor,unassigned,LogReg,0.591,0.324,0.068,0.017,LumA,0.591
+GSM1046723,MMTV PyMT,tumor,unassigned,LogReg,0.932,0.032,0.027,0.009,LumA,0.932
+GSM1046725,MMTV PyMT,tumor,PyMTEx,LogReg,0.457,0.416,0.097,0.03,LumA,0.457
+GSM1046728,MMTV PyMT,tumor,PyMTEx,LogReg,0.184,0.753,0.051,0.012,LumB,0.753
+GSM1046730,MMTV PyMT,tumor,PyMTEx,LogReg,0.24,0.633,0.075,0.052,LumB,0.633
+GSM1046733,MMTV PyMT,tumor,PyMTEx,LogReg,0.381,0.526,0.062,0.031,LumB,0.526
+GSM1046736,MMTV PyMT,tumor,PyMTEx,LogReg,0.806,0.129,0.051,0.015,LumA,0.806
+GSM1046738,MMTV PyMT,tumor,unassigned,LogReg,0.963,0.035,0.001,0.0,LumA,0.963
+GSM1046741,MMTV Wnt1,tumor,Wnt1-EarlyEx,LogReg,0.837,0.042,0.111,0.01,LumA,0.837
+GSM1046744,MMTV Wnt1,tumor,Wnt1-EarlyEx,LogReg,0.994,0.005,0.001,0.0,LumA,0.994
+GSM1046747,MMTV Wnt1,tumor,Wnt1-LateEx,LogReg,0.972,0.024,0.002,0.002,LumA,0.972
+GSM1046749,MMTV Wnt1,tumor,Wnt1-EarlyEx,LogReg,0.932,0.019,0.048,0.002,LumA,0.932
+GSM1046752,MMTV Wnt1,tumor,Wnt1-EarlyEx,LogReg,0.976,0.021,0.002,0.001,LumA,0.976
+GSM1046755,MMTV Wnt1,tumor,Normal-likeEx,LogReg,0.999,0.001,0.0,0.0,LumA,0.999
+GSM1046757,MMTV Neu,tumor,NeuEx,LogReg,0.682,0.095,0.098,0.126,LumA,0.682
+GSM1046761,MMTV Neu,tumor,NeuEx,LogReg,0.829,0.057,0.065,0.048,LumA,0.829
+GSM1046766,MMTV Neu,tumor,NeuEx,LogReg,0.817,0.021,0.027,0.135,LumA,0.817
+GSM1046769,MMTV Neu,tumor,Normal-likeEx,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046774,MMTV PyMT,tumor,unassigned,LogReg,0.257,0.295,0.384,0.064,Basal,0.384
+GSM1046778,MMTV PyMT,tumor,unassigned,LogReg,0.93,0.019,0.015,0.036,LumA,0.93
+GSM1046781,MMTV Wnt1,tumor,Wnt1-EarlyEx,LogReg,0.757,0.026,0.206,0.012,LumA,0.757
+GSM1046784,MMTV Wnt1,tumor,Wnt1-EarlyEx,LogReg,0.993,0.0,0.006,0.001,LumA,0.993
+GSM1046927,Mammary Normal Lactating,normal,Normal-likeEx,LogReg,0.952,0.047,0.001,0.0,LumA,0.952
+GSM1046928,Mammary Normal Lactating,normal,Normal-likeEx,LogReg,0.98,0.02,0.0,0.0,LumA,0.98
+GSM1046929,Wap Myc,tumor,Class8Ex,LogReg,0.975,0.009,0.012,0.003,LumA,0.975
+GSM1046930,Wap Myc,tumor,MycEx,LogReg,0.344,0.376,0.166,0.114,LumB,0.376
+GSM1046931,Wap Myc,tumor,MycEx,LogReg,0.067,0.813,0.063,0.058,LumB,0.813
+GSM1046932,Wap Myc,tumor,MycEx,LogReg,0.059,0.887,0.028,0.026,LumB,0.887
+GSM1046933,Wap Myc,tumor,MycEx,LogReg,0.125,0.767,0.071,0.038,LumB,0.767
+GSM1046934,Wap Myc,tumor,MycEx,LogReg,0.023,0.925,0.025,0.027,LumB,0.925
+GSM1046935,Wap Myc,tumor,MycEx,LogReg,0.996,0.003,0.001,0.0,LumA,0.996
+GSM1046936,Wap Myc,tumor,MycEx,LogReg,0.989,0.01,0.001,0.0,LumA,0.989
+GSM1046937,Rb,tumor,Normal-likeEx,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046938,PIK3CA,tumor,Squamous-likeEx,LogReg,0.865,0.02,0.112,0.003,LumA,0.865
+GSM1046939,PIK3CA,tumor,Squamous-likeEx,LogReg,0.976,0.002,0.021,0.001,LumA,0.976
+GSM1046940,PIK3CA,tumor,Class8Ex,LogReg,0.938,0.011,0.049,0.002,LumA,0.938
+GSM1046941,PIK3CA,tumor,Squamous-likeEx,LogReg,0.995,0.002,0.003,0.001,LumA,0.995
+GSM1046942,PIK3CA,tumor,Normal-likeEx,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046943,PIK3CA,tumor,Squamous-likeEx,LogReg,0.883,0.01,0.105,0.002,LumA,0.883
+GSM1046944,PIK3CA,tumor,Squamous-likeEx,LogReg,0.978,0.011,0.011,0.001,LumA,0.978
+GSM1046945,PIK3CA,tumor,Class14Ex,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046946,PIK3CA,tumor,Class14Ex,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046947,PIK3CA,tumor,Class14Ex,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046948,PIK3CA,tumor,Class14Ex,LogReg,0.959,0.008,0.025,0.008,LumA,0.959
+GSM1046949,PIK3CA,tumor,Class14Ex,LogReg,1.0,0.0,0.0,0.0,LumA,1.0
+GSM1046950,STAT1-/-,tumor,Stat1Ex,LogReg,0.686,0.262,0.016,0.036,LumA,0.686
+GSM1046951,STAT1-/-,tumor,Stat1Ex,LogReg,0.487,0.453,0.03,0.03,LumA,0.487
+GSM1046952,STAT1-/-,tumor,Stat1Ex,LogReg,0.562,0.411,0.018,0.009,LumA,0.562
+GSM1046953,STAT1-/-,tumor,Stat1Ex,LogReg,0.942,0.027,0.01,0.021,LumA,0.942
+GSM1046954,STAT1-/-,tumor,Stat1Ex,LogReg,0.886,0.097,0.004,0.012,LumA,0.886
+GSM1046955,STAT1-/-,tumor,Stat1Ex,LogReg,0.837,0.135,0.005,0.023,LumA,0.837
+GSM1046956,STAT1-/-,tumor,Stat1Ex,LogReg,1.0,0.0,0.0,0.0,LumA,1.0

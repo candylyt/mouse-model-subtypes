@@ -1,0 +1,9 @@
+comparison,classifier,features,n_class0,n_class1,AUROC_mean,AUROC_sd,bal_acc_mean,bal_acc_sd
+human vs mouse,MLP,MLP embedding (no adversary),803,102,0.966,0.022,0.892,0.057
+human vs mouse,LogReg,MLP embedding (no adversary),803,102,0.989,0.013,0.952,0.023
+negative control (TCGA vs TCGA),MLP,MLP embedding (no adversary),701,102,0.497,0.057,0.491,0.048
+negative control (TCGA vs TCGA),LogReg,MLP embedding (no adversary),701,102,0.49,0.069,0.492,0.058
+human vs mouse,MLP,DANN embedding,803,102,0.91,0.064,0.84,0.074
+human vs mouse,LogReg,DANN embedding,803,102,0.994,0.009,0.969,0.022
+negative control (TCGA vs TCGA),MLP,DANN embedding,701,102,0.514,0.06,0.514,0.053
+negative control (TCGA vs TCGA),LogReg,DANN embedding,701,102,0.531,0.061,0.529,0.056

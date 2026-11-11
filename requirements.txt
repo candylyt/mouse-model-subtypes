@@ -1,0 +1,8 @@
+# Python 3.10 (tested). Install with:  pip install -r requirements.txt
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+joblib==1.6.0
+openpyxl==3.1.5      # reads references/pfefferle2013_tableS1.xlsx (step 02)

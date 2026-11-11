@@ -1,0 +1,16 @@
+model,n,Pfefferle homogeneity,chips,Centroid: counts,Centroid: majority,Centroid: % in majority,Centroid: mean confidence,LogReg: counts,LogReg: majority,LogReg: % in majority,LogReg: mean confidence,methods agree (%),Pfefferle (via each tumour's class)
+PIK3CA,12,semi-homogeneous,GPL11383,Basal 5 / Her2 1 / LumA 6,LumA,50,0.58,LumA 12,LumA,100,0.97,50,no counterpart 6 / Normal-like 6
+MMTV PyMT,10,homogeneous,"GPL10732, GPL11383, GPL2881",Basal 3 / Her2 1 / LumB 4 / LumA 2,LumB,40,0.38,Basal 1 / LumB 3 / LumA 6,LumA,60,0.7,60,no counterpart 10
+MMTV Aib1,9,heterogeneous,GPL10732,LumA 9,LumA,100,0.64,LumA 9,LumA,100,0.99,100,Her2 4 / Basal or LumB 2 / Normal-like 1 / no counterpart 1 / Claudin-low 1
+p18-/-,9,heterogeneous,"GPL10732, GPL11383, GPL2881",Basal 2 / Her2 1 / LumB 2 / LumA 4,LumA,44,0.39,LumB 1 / LumA 8,LumA,89,0.88,56,Her2 5 / no counterpart 2 / Normal-like 2
+MMTV HRAS,8,semi-homogeneous,"GPL10732, GPL2881",LumB 1 / LumA 7,LumA,88,0.48,LumA 8,LumA,100,0.97,88,LumA 5 / no counterpart 3
+MMTV Wnt1,8,semi-homogeneous,"GPL10732, GPL11383, GPL2881",Basal 3 / LumA 5,LumA,62,0.49,LumA 8,LumA,100,0.93,62,no counterpart 7 / Normal-like 1
+Wap Myc,8,homogeneous,"GPL10732, GPL2881",Basal 2 / LumB 4 / LumA 2,LumB,50,0.45,LumB 5 / LumA 3,LumB,62,0.84,62,Basal or LumB 7 / no counterpart 1
+p53-/-,8,heterogeneous,"GPL11383, GPL4134",Basal 5 / Her2 1 / LumB 2,Basal,62,0.46,Basal 1 / LumB 6 / LumA 1,LumB,75,0.73,38,no counterpart 5 / Claudin-low 2 / Normal-like 1
+STAT1-/-,7,homogeneous,GPL11383,Her2 4 / LumB 2 / LumA 1,Her2,57,0.44,LumA 7,LumA,100,0.77,14,no counterpart 7
+MMTV Neu,6,homogeneous,"GPL10732, GPL11383, GPL2881",Basal 1 / Her2 2 / LumB 1 / LumA 2,tie,33,0.45,LumA 6,LumA,100,0.82,33,LumA 4 / Normal-like 2
+C3 Tag,5,homogeneous,"GPL2881, GPL4134",Basal 4 / LumB 1,Basal,80,0.48,LumB 4 / LumA 1,LumB,80,0.86,20,Basal 4 / Claudin-low 1
+MMTV FGF3,5,semi-homogeneous,GPL10732,LumA 5,LumA,100,0.58,LumA 5,LumA,100,0.98,100,Normal-like 2 / Her2 2 / no counterpart 1
+MMTV Myc,5,homogeneous,GPL4134,Basal 3 / LumB 2,Basal,60,0.42,LumB 2 / LumA 3,LumA,60,0.78,40,Basal or LumB 4 / no counterpart 1
+Rb,1,heterogeneous,GPL2881,LumA 1,LumA,100,0.76,LumA 1,LumA,100,1.0,100,Normal-like 1
+"p53+/-, IR",1,heterogeneous,GPL4134,LumA 1,LumA,100,0.32,LumB 1,LumB,100,0.79,0,Claudin-low 1

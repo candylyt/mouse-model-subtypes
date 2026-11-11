@@ -1,0 +1,17 @@
+,"all 10,352","selected 2,011"
+before z: PC1+PC2 variation (%),86.0999984741211,64.5999984741211
+"before z: dataset separation (silhouette, PC1-2)",0.96,0.84
+after z: PC1+PC2 variation (%),12.899999618530273,17.100000381469727
+"human subtype separation (silhouette, PC1-10)",0.09,0.108
+Basal vs rest on PC1 (eta2),0.61,0.61
+TCGA variation captured by joint PC1-10 (%),35.5,43.70000076293945
+METABRIC variation captured by joint PC1-10 (%),29.5,29.799999237060547
+Mouse variation captured by joint PC1-10 (%),15.600000381469727,21.700000762939453
+mouse spread / human spread (PC1-2),0.25999999046325684,0.699999988079071
+mouse PCA: PC1 variation (%),25.200000762939453,28.100000381469727
+mouse PC1 explained by chip (eta2),0.96,0.94
+mouse PC1 explained by model (eta2),0.6,0.62
+mouse PC2 explained by chip (eta2),0.87,0.88
+mouse PC2 explained by model (eta2),0.69,0.65
+"mouse grouping by model (silhouette, PC1-10, models n>=5)",0.108,0.054
+"mouse grouping by chip (silhouette, PC1-10)",0.348,0.375

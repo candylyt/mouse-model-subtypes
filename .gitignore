@@ -1,0 +1,17 @@
+# data lives on Google Drive (see data/README.md)
+data/raw/*
+data/processed/*
+!data/README.md
+*.soft.gz
+geo_cache/
+
+# caches and logs
+**/parts/
+*.log
+log.txt
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# leftovers to delete by hand
+_to_delete/
