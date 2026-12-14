@@ -1,6 +1,6 @@
 # Matching mouse mammary tumour models to human breast cancer subtypes
 
-COMS 4762 (Machine Learning for Functional Genomics), Fall 2026 - Yuting Liu & Sally.
+COMS 4762 (Machine Learning for Functional Genomics), Fall 2026 - Yuting Liu & Sally Go.
 
 Mouse models are used to study breast cancer, but it is often unclear which human subtype (PAM50: Luminal A,
 Luminal B, HER2-enriched, Basal-like) a given mouse model resembles. We train classifiers on human tumours
@@ -19,7 +19,8 @@ data/                NOT in git - download from Google Drive, see data/README.md
 references/          Pfefferle et al. 2013 Table 1, Table 2 (screenshots) and Table S1 (sample labels)
 scripts/             numbered pipeline steps 01-13 (+ scripts/sally/ for the human preprocessing and models)
 results/             small result tables (CSV/JSON); results/models/ = Sally's model outputs
-figures/             report figures
+  models/final/      the results used in the final report (one complete run)
+figures/             report figures; figures/final/ = figures in the final report
 ```
 
 ## Setup
@@ -32,7 +33,9 @@ pip install -r requirements.txt
 
 All scripts are run from the repository root, e.g. `python scripts/05_select_genes.py`.
 They use a fixed seed (0) and fixed model settings, so re-running reproduces the tables and figures exactly.
-Run times are for a 4-core laptop.
+Run times are for a 4-core laptop. Sally's notebooks (S1, S2) run on Google Colab; their neural network results
+change slightly between fresh runtimes, so the final report uses the saved run in `results/models/final/`
+(see `scripts/sally/README.md`).
 
 ## Pipeline (run order)
 
@@ -41,10 +44,10 @@ Run times are for a 4-core laptop.
 | 01 | `01_load_mouse_data.py` | Parse the GEO SOFT file; probes -> genes per chip (handles "FOXA1\|LOC..." labels); average probes per gene | `data/processed/mouse_expr.csv`, `mouse_samples.csv` | 30 s |
 | 02 | `02_merge_pfefferle_labels.py` | Add model, strain, lab and Pfefferle class from Table S1 | `mouse_samples.csv` (final) | 5 s |
 | 03 | `03_make_shared_genes.py` | One-to-one human-mouse orthologs present in TCGA, METABRIC and all 110 mouse samples | `shared_genes.csv` (10,352 genes) | 20 s |
-| S1 | `sally/` (to add) | Human data + PAM50 labels; aligned log matrices on the 10,352 genes; rank-normalised matrices | `*_aligned.csv`, `*_rank.csv` | - |
+| S1 | `sally/sally_datacleaning.ipynb` | Download TCGA and METABRIC from cBioPortal; keep tumours labelled LumA, LumB, Basal or Her2 | `tcga_expr.csv`, `metabric_expr.csv`, label files | - |
 | 04 | `04_make_tcga_split.py` | Stratified 85/15 TCGA split, seed 0 | `tcga_split.csv` (803 / 142) | 5 s |
 | 05 | `05_select_genes.py` | On TCGA training tumours: drop barely-expressed genes, top 2,000 by variance, force in PAM50 genes | `selected_genes.csv` (2,011 genes) | 15 s |
-| S2 | `sally/` (to add) | Baselines (Centroid, LogReg), MLP, DANN on the split and genes above | `results/models/` | - |
+| S2 | `sally/sally_eda.ipynb` | Aligned and rank-normalised matrices; baselines (Centroid, LogReg), MLP, DANN; discriminator pretraining; label shift test (global DANN, class-aware DANN, IWDAN + BBSE); final mouse predictions; platform test | `results/models/`, `results/models/final/`, `figures/final/` | - |
 | 06 | `06_check_gene_count.py` | CV check: top-N genes vs all 10,352 (supports step 05) | `results/gene_selection/`, `figures/gene_selection/` | 2 min |
 | 07 | `07_exploratory_plots.py --genes all` / `--genes selected` | PCA (human + mouse, mouse only) and marker-gene heatmap | `figures/exploratory_*_genes/`, `results/exploratory/` | 30 s each |
 | 08 | `08_compare_gene_sets.py` | Numbers behind the all-vs-selected PCA comparison | `results/exploratory/comparison_metrics_all_vs_selected.csv` | 1 min |
@@ -60,15 +63,19 @@ e.g. `python scripts/11_species_check_mlp.py "human vs mouse" rank "selected 2,0
 ## Key design choices
 
 - **No test leakage.** The TCGA test tumours (142) are never used to choose genes, preprocessing or settings.
-  METABRIC labels and Pfefferle's matches are used only for final evaluation.
+  METABRIC labels and Pfefferle's matches are used only for evaluation, except in upper-bound variants of the
+  label shift test, which are trained with the true METABRIC labels or subtype mix on purpose.
 - **Gene set.** Models use the 2,011 selected genes; ranks (arm B) are computed across all 10,352 genes first.
 - **Preprocessing arms.** A: z-score each gene within each dataset (mouse statistics from the 102 tumours).
   B: per-sample rank, inverse-normal transformed. Variant: rank, then z-score.
 - **Species check.** Per-dataset z-scoring makes every gene's average equal in both groups, so a linear
   classifier scores AUROC 0.5 by construction (step 10); the informative check uses an MLP (step 11),
   z-scoring inside each CV fold, undersampling to balance groups, and a TCGA-vs-TCGA negative control.
+- **Label shift test.** METABRIC is subsampled to four subtype mixes and used as the unlabelled DANN target,
+  then every model is evaluated on all 1,608 METABRIC tumours, so HER2-enriched prevalence is the same for
+  every target. Every setting uses seeds 0, 1 and 2.
 
-## Main results so far
+## Main results
 
 | Species check (MLP AUROC, 2,011 genes; 0.5 = cannot tell apart) | Log values | Z-score | Rank | Rank, then z-score |
 |---|---|---|---|---|
@@ -76,11 +83,20 @@ e.g. `python scripts/11_species_check_mlp.py "human vs mouse" rank "selected 2,0
 | TCGA vs METABRIC | 1.00 | 1.00 | 1.00 | 1.00 |
 | Negative control (TCGA vs TCGA) | 0.51 | 0.50 | 0.50 | 0.50 |
 
-- No preprocessing removes the human-mouse (or platform) signature.
-- On learned features, DANN lowers human-vs-mouse AUROC only slightly (MLP probe 0.97 -> 0.91), and its
-  features stay linearly separable (logistic regression 0.99), so the current DANN aligns weakly.
-- Baselines: LogReg calls 78 of 102 mouse tumours LumA; Centroid agrees with Pfefferle's human match for
-  16 of 24 comparable tumours off chip GPL10732 but 2 of 13 on it. Mouse data carry a strong chip effect.
+- No preprocessing removes the human-mouse (or platform) signature. TranscriptFormer embeddings do not either
+  (human vs mouse 0.99, TCGA vs METABRIC 1.00 after per-dataset standardisation).
+- Discriminator pretraining makes DANN alignment work. A new discriminator on the learned features drops from
+  AUROC 0.94 to 0.89, while METABRIC macro-F1 stays about 0.80.
+- Global DANN loses HER2-enriched tumours under label shift. HER2-enriched auPR on METABRIC is 0.76 to 0.78
+  without alignment and falls to 0.67 when the target has no HER2-enriched tumours. Even weak alignment
+  (lambda = 0.1) loses most of it.
+- Class-aware DANN does not recover the loss with predicted labels, but reaches 0.76 to 0.90 with true labels,
+  so pseudo-label quality is the bottleneck. IWDAN + BBSE gains about 0.01 over a matched global DANN.
+- On mouse tumours, alignment makes calls less stable across seeds (82% of tumours without alignment vs
+  68-69% with it). All methods agree on the majority call for 7 of 15 Pfefferle expression classes.
+- Chip effect: among models measured on more than one chip, every GPL10732 tumour is called LumA
+  (12 of 12 vs 14 of 50 on other chips, Fisher p = 4e-6). Agreement with Pfefferle's human match is
+  2 of 13 on GPL10732 for every method.
 
 ## References
 
