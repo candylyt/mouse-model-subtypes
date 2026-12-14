@@ -1,0 +1,103 @@
+,model,paper_expr_class,source_only,global_DANN,CA_soft,IWDAN_BBSE
+GSM1046307,p53-/-,p53null-LuminalEx,Basal,Basal,Basal,Her2
+GSM1046308,p53-/-,Class14Ex,Basal,Basal,Basal,Basal
+GSM1046309,p53-/-,Claudin-lowEx,LumB,LumB,LumB,LumB
+GSM1046310,p53-/-,p53null-LuminalEx,Her2,Basal,Basal,Her2
+GSM1046311,p53-/-,p53null-LuminalEx,LumB,Basal,Basal,Her2
+GSM1046312,p53-/-,p53null-LuminalEx,Basal,Basal,Basal,Her2
+GSM1046313,p53-/-,Squamous-likeEx,Basal,Basal,Basal,Basal
+GSM1046314,p18-/-,Squamous-likeEx,Basal,Basal,Basal,Basal
+GSM1046315,p18-/-,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046316,p18-/-,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046317,p18-/-,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046318,p18-/-,Erbb2-likeEx,LumA,LumA,LumB,LumB
+GSM1046319,p18-/-,Erbb2-likeEx,LumB,Basal,Her2,LumB
+GSM1046320,p18-/-,unassigned,LumA,LumA,Her2,LumA
+GSM1046321,p18-/-,Erbb2-likeEx,Her2,LumA,Her2,LumA
+GSM1046322,p18-/-,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046323,"p53+/-, IR",Claudin-lowEx,LumB,LumB,LumB,LumB
+GSM1046324,p53-/-,Claudin-lowEx,LumB,LumB,LumB,LumB
+GSM1046472,C3 Tag,C3TagEx,LumB,LumB,LumB,LumB
+GSM1046473,C3 Tag,C3TagEx,LumB,Basal,LumB,LumB
+GSM1046474,C3 Tag,Claudin-lowEx,LumB,LumB,LumB,LumB
+GSM1046475,C3 Tag,C3TagEx,LumB,Basal,LumB,LumB
+GSM1046476,C3 Tag,C3TagEx,LumB,Basal,LumB,LumB
+GSM1046477,MMTV Aib1,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046478,MMTV Aib1,unassigned,LumA,LumA,LumA,LumA
+GSM1046479,MMTV Aib1,MycEx,LumA,LumA,LumA,LumA
+GSM1046480,MMTV Aib1,Claudin-lowEx,LumA,LumA,LumA,LumA
+GSM1046481,MMTV Aib1,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046482,MMTV Aib1,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046483,MMTV Aib1,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046484,MMTV Aib1,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046485,MMTV Aib1,MycEx,LumA,LumA,LumA,LumA
+GSM1046486,MMTV FGF3,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046487,MMTV FGF3,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046488,MMTV FGF3,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046489,MMTV FGF3,Erbb2-likeEx,LumA,LumA,LumA,LumA
+GSM1046490,MMTV FGF3,Wnt1-LateEx,LumA,LumA,LumA,LumA
+GSM1046491,MMTV HRAS,NeuEx,LumA,LumA,LumA,LumA
+GSM1046492,MMTV HRAS,NeuEx,LumA,LumA,LumA,LumA
+GSM1046493,MMTV HRAS,Class8Ex,LumA,LumA,LumA,LumA
+GSM1046494,MMTV HRAS,unassigned,LumA,LumA,LumA,LumA
+GSM1046495,MMTV HRAS,NeuEx,LumA,LumA,Her2,LumA
+GSM1046496,MMTV HRAS,NeuEx,Her2,LumA,Her2,LumA
+GSM1046497,MMTV HRAS,NeuEx,LumA,LumA,Her2,LumA
+GSM1046498,MMTV HRAS,Class8Ex,LumA,LumA,LumA,LumA
+GSM1046700,MMTV Myc,MycEx,LumB,LumB,Her2,LumB
+GSM1046702,MMTV Myc,MycEx,LumA,LumB,LumA,LumB
+GSM1046704,MMTV Myc,MycEx,LumB,LumB,Her2,LumB
+GSM1046707,MMTV Myc,MycEx,Basal,LumB,Her2,LumB
+GSM1046710,MMTV Myc,Class8Ex,LumA,Basal,Basal,Basal
+GSM1046714,MMTV Neu,NeuEx,Her2,LumA,Her2,LumA
+GSM1046717,MMTV Neu,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046720,MMTV PyMT,unassigned,LumB,LumA,Her2,LumA
+GSM1046723,MMTV PyMT,unassigned,LumA,LumA,Her2,LumA
+GSM1046725,MMTV PyMT,PyMTEx,LumB,LumB,Her2,LumA
+GSM1046728,MMTV PyMT,PyMTEx,LumB,LumB,Her2,LumB
+GSM1046730,MMTV PyMT,PyMTEx,LumB,LumB,Her2,LumB
+GSM1046733,MMTV PyMT,PyMTEx,LumB,LumB,Her2,LumA
+GSM1046736,MMTV PyMT,PyMTEx,Basal,LumA,Her2,LumA
+GSM1046738,MMTV PyMT,unassigned,LumA,LumA,LumA,LumA
+GSM1046741,MMTV Wnt1,Wnt1-EarlyEx,Basal,Basal,Basal,Basal
+GSM1046744,MMTV Wnt1,Wnt1-EarlyEx,LumA,LumA,LumA,LumA
+GSM1046747,MMTV Wnt1,Wnt1-LateEx,LumA,LumA,LumA,LumA
+GSM1046749,MMTV Wnt1,Wnt1-EarlyEx,LumA,Basal,Basal,Basal
+GSM1046752,MMTV Wnt1,Wnt1-EarlyEx,LumA,LumA,LumA,LumA
+GSM1046755,MMTV Wnt1,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046757,MMTV Neu,NeuEx,Her2,LumB,Her2,Basal
+GSM1046761,MMTV Neu,NeuEx,Her2,LumB,Her2,Basal
+GSM1046766,MMTV Neu,NeuEx,Her2,LumB,Her2,Basal
+GSM1046769,MMTV Neu,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046774,MMTV PyMT,unassigned,Basal,Basal,Basal,Basal
+GSM1046778,MMTV PyMT,unassigned,Her2,LumB,Her2,Basal
+GSM1046781,MMTV Wnt1,Wnt1-EarlyEx,Basal,Basal,Basal,Basal
+GSM1046784,MMTV Wnt1,Wnt1-EarlyEx,LumA,Basal,Basal,Basal
+GSM1046929,Wap Myc,Class8Ex,LumA,LumA,LumA,LumA
+GSM1046930,Wap Myc,MycEx,Her2,Her2,Her2,LumB
+GSM1046931,Wap Myc,MycEx,LumB,Her2,LumB,LumB
+GSM1046932,Wap Myc,MycEx,LumB,LumB,LumB,LumB
+GSM1046933,Wap Myc,MycEx,LumB,LumB,LumB,LumB
+GSM1046934,Wap Myc,MycEx,LumB,LumB,LumB,LumB
+GSM1046935,Wap Myc,MycEx,LumA,LumA,LumA,LumA
+GSM1046936,Wap Myc,MycEx,LumA,LumA,LumA,LumA
+GSM1046937,Rb,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046938,PIK3CA,Squamous-likeEx,Basal,Basal,Basal,Basal
+GSM1046939,PIK3CA,Squamous-likeEx,Basal,Basal,Basal,Basal
+GSM1046940,PIK3CA,Class8Ex,Basal,Basal,Basal,Basal
+GSM1046941,PIK3CA,Squamous-likeEx,LumA,LumA,Basal,LumA
+GSM1046942,PIK3CA,Normal-likeEx,LumA,LumA,LumA,LumA
+GSM1046943,PIK3CA,Squamous-likeEx,Basal,Basal,Basal,Basal
+GSM1046944,PIK3CA,Squamous-likeEx,LumA,Basal,Basal,Basal
+GSM1046945,PIK3CA,Class14Ex,LumA,LumA,LumA,LumA
+GSM1046946,PIK3CA,Class14Ex,LumA,LumA,LumA,LumA
+GSM1046947,PIK3CA,Class14Ex,LumA,LumA,LumA,LumA
+GSM1046948,PIK3CA,Class14Ex,Basal,Basal,Basal,Basal
+GSM1046949,PIK3CA,Class14Ex,LumA,LumA,LumA,LumA
+GSM1046950,STAT1-/-,Stat1Ex,LumA,LumB,LumB,LumB
+GSM1046951,STAT1-/-,Stat1Ex,LumB,LumB,LumB,LumB
+GSM1046952,STAT1-/-,Stat1Ex,LumB,LumB,LumB,LumB
+GSM1046953,STAT1-/-,Stat1Ex,LumA,LumB,LumB,LumB
+GSM1046954,STAT1-/-,Stat1Ex,LumA,LumB,LumB,LumB
+GSM1046955,STAT1-/-,Stat1Ex,LumA,LumB,LumB,LumB
+GSM1046956,STAT1-/-,Stat1Ex,LumA,LumA,LumA,LumA
