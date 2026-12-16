@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "order": "random",
+    "L": 3000,
+    "assay": "unknown",
+    "cv_macro_F1": 0.835,
+    "reason": "best by > 1 SD"
+  },
+  "human": {
+    "TranscriptFormer (shared) | TCGA test": {
+      "macro_F1": 0.804,
+      "macro_F1_95CI": "0.709\u20130.876"
+    },
+    "TranscriptFormer (shared) | METABRIC": {
+      "macro_F1": 0.559,
+      "macro_F1_95CI": "0.531\u20130.587"
+    },
+    "genes, no model (shared) | TCGA test": {
+      "macro_F1": 0.82,
+      "macro_F1_95CI": "0.726\u20130.895"
+    },
+    "genes, no model (shared) | METABRIC": {
+      "macro_F1": 0.427,
+      "macro_F1_95CI": "0.403\u20130.450"
+    }
+  },
+  "human_vs_mouse_AUROC_TF_shared": {
+    "LogReg": 1.0,
+    "MLP": 1.0
+  },
+  "mouse_tumour_calls": {
+    "LumB": 44,
+    "Basal": 35,
+    "Her2": 23
+  },
+  "lr_knn_agreement_tumours": 0.333,
+  "chip_effects": {
+    "TranscriptFormer (shared)": {
+      "platform predictable from embedding (balanced acc)": 0.92,
+      "chance": 0.25,
+      "Cram\u00e9r's V: call vs platform": 0.55,
+      "Cram\u00e9r's V: call vs mouse model": 0.58
+    },
+    "genes, no model (shared)": {
+      "platform predictable from embedding (balanced acc)": 0.92,
+      "chance": 0.25,
+      "Cram\u00e9r's V: call vs platform": NaN,
+      "Cram\u00e9r's V: call vs mouse model": NaN
+    }
+  },
+  "normals": {
+    "normal calls": {
+      "Basal": 7,
+      "LumB": 1
+    },
+    "median confidence, normal": 0.653,
+    "median confidence, tumour": 0.664,
+    "Mann-Whitney p (normal < tumour)": 0.5820711777895098
+  },
+  "sensitivity_all_genes": {
+    "human vs mouse AUROC (LogReg / MLP)": {
+      "LogReg": 1.0,
+      "MLP": 1.0
+    },
+    "kappa shared vs all, mouse tumours": 0.16,
+    "calls changed": 61
+  }
+}

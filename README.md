@@ -17,10 +17,14 @@ data/                NOT in git - download from Google Drive, see data/README.md
   raw/               public inputs (GEO SOFT file, BioMart orthologs, TCGA / METABRIC)
   processed/         files made by the pipeline (mouse tables, shared genes, split, gene list, aligned/ranked matrices)
 references/          Pfefferle et al. 2013 Table 1, Table 2 (screenshots) and Table S1 (sample labels)
-scripts/             numbered pipeline steps 01-13 (+ scripts/sally/ for the human preprocessing and models)
+scripts/             numbered pipeline steps 01-13
+  sally/             the human preprocessing and the DANN models (notebooks)
+  transcriptformer/  the frozen-embedding arm and the tissue composition analysis (notebooks)
 results/             small result tables (CSV/JSON); results/models/ = Sally's model outputs
   models/final/      the results used in the final report (one complete run)
+  transcriptformer/  TranscriptFormer and tissue composition tables
 figures/             report figures; figures/final/ = figures in the final report
+  transcriptformer/  TranscriptFormer and tissue composition figures
 ```
 
 ## Setup
@@ -56,6 +60,10 @@ change slightly between fresh runtimes, so the final report uses the saved run i
 | 11 | `11_species_check_mlp.py` | Same with a small MLP; inputs log / z-score / rank / rank then z-score; negative control | `results/species_check/mlp_*.csv` | 5 min |
 | 12 | `12_diagnose_negative_control.py` | Why balancing uses undersampling (prints only) | - | 1 min |
 | 13 | `13_species_check_embeddings.py` | Species check on DANN vs plain-MLP embeddings | `results/species_check/embeddings_*.csv` | 1 min |
+| T1 | `transcriptformer/01_prepare_inputs.ipynb` | Gene IDs, quantile mapping, single-cell-like pseudo-counts | `TranscriptFormer/inputs/*.h5ad` (Drive) | 10 min |
+| T2 | `transcriptformer/02_run_inference.ipynb` | Install TF-Exemplar, pilot, tuning grid on TCGA train, full embedding runs | `TranscriptFormer/embeddings/*.csv` (Drive) | 1-1.5 h, **GPU** |
+| T3 | `transcriptformer/03_evaluate.ipynb` | Linear probe: human metrics, species mixing, mouse calls, all-genes sensitivity | `results/transcriptformer/03_*` | 15 min |
+| T4 | `transcriptformer/cloud/04_confounders.ipynb` | Per-dataset standardisation; tissue composition; agreement with Pfefferle; species / platform check | `results/transcriptformer/04_*` | 25 min |
 
 Steps 10 and 11 cache each finished setting under `results/species_check/parts/` and can be run in pieces,
 e.g. `python scripts/11_species_check_mlp.py "human vs mouse" rank "selected 2,011"`.
@@ -71,6 +79,14 @@ e.g. `python scripts/11_species_check_mlp.py "human vs mouse" rank "selected 2,0
 - **Species check.** Per-dataset z-scoring makes every gene's average equal in both groups, so a linear
   classifier scores AUROC 0.5 by construction (step 10); the informative check uses an MLP (step 11),
   z-scoring inside each CV fold, undersampling to balance groups, and a TCGA-vs-TCGA negative control.
+- **Frozen embeddings.** TranscriptFormer weights are never updated; only a logistic regression on top is
+  fitted, on the 803 TCGA training tumours. Bulk profiles are quantile-mapped to single-cell-like counts
+  because the model expects counts, which puts the input outside its training distribution - a control
+  classifier on the converted counts themselves shows how much of any result is the conversion.
+- **Tissue composition.** Four marker scores (immune, stromal, adipocyte, epithelial) per sample, then a
+  cross-validated logistic regression that tries to predict each method's mouse calls from those four
+  numbers alone. If it succeeds better than it predicts real human subtypes, the calls are reading the
+  tissue mixture rather than the tumour cells.
 - **Label shift test.** METABRIC is subsampled to four subtype mixes and used as the unlabelled DANN target,
   then every model is evaluated on all 1,608 METABRIC tumours, so HER2-enriched prevalence is the same for
   every target. Every setting uses seeds 0, 1 and 2.
@@ -97,9 +113,28 @@ e.g. `python scripts/11_species_check_mlp.py "human vs mouse" rank "selected 2,0
 - Chip effect: among models measured on more than one chip, every GPL10732 tumour is called LumA
   (12 of 12 vs 14 of 50 on other chips, Fisher p = 4e-6). Agreement with Pfefferle's human match is
   2 of 13 on GPL10732 for every method.
+- TranscriptFormer does not transfer. The conversion is fine (macro-F1 0.804 on held-out TCGA vs 0.820 for
+  the same probe on the converted counts), but its apparent cross-dataset advantage on METABRIC
+  (0.559 vs 0.427) disappears once each dataset is standardised (0.721 vs 0.752): the model was correcting
+  a dataset offset, not adding biology. It agrees with Pfefferle on 16 of 37 tumours, the same as the best
+  alignment method, and hits the same 2-of-13 wall on GPL10732 despite sharing none of the gene selection.
+- Mouse calls track tissue composition. The four composition scores predict every method's mouse calls
+  better than they predict real human subtypes (adipocyte eta-squared 0.23-0.54 vs 0.12 and 0.07), always
+  in the same direction: fat- and stroma-rich samples are called LumA. Regressing composition out of the
+  TranscriptFormer embeddings leaves held-out TCGA accuracy almost unchanged (0.804 -> 0.775) but drops
+  agreement with Pfefferle from 43% to 16%, below chance.
 
 ## References
 
 Pfefferle AD et al. Transcriptomic classification of genetically engineered mouse models of breast cancer
 identifies human subtype counterparts. *Genome Biology* 14, R125 (2013). https://doi.org/10.1186/gb-2013-14-11-r125
 Tables 1, 2 and S1 in `references/` are reproduced from this open-access article.
+
+Pearce JD et al. TranscriptFormer: a generative cell atlas across 1.5 billion years of evolution.
+*Science* (2026). https://doi.org/10.1126/science.aec8514
+
+Becht E et al. Estimating the population abundance of tissue-infiltrating immune and stromal cell
+populations using gene expression. *Genome Biology* 17, 218 (2016). https://doi.org/10.1186/s13059-016-1070-5
+
+Petitprez F et al. The murine Microenvironment Cell Population counter method. *Genome Medicine* 12, 86
+(2020). https://doi.org/10.1186/s13073-020-00783-w

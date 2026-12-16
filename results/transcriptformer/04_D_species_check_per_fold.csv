@@ -1,0 +1,301 @@
+comparison,features,input,n_class0,n_class1,fold,AUROC,balanced_accuracy,epochs
+human vs mouse,TranscriptFormer (shared genes),log,803,102,0,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,1,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,2,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,3,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,4,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,5,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,6,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,7,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,8,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,9,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,10,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,11,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,12,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,13,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,14,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,15,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,16,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,17,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,18,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,19,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,20,1.0,0.9937888198757764,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,21,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,22,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,23,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),log,803,102,24,1.0,1.0,12
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,0,1.0,0.9751552795031055,15
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,1,1.0,0.984472049689441,16
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,2,0.9987577639751553,0.9751552795031055,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,3,0.999702380952381,0.9730654761904762,15
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,4,0.9619047619047618,0.8949404761904762,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,5,0.9580745341614907,0.9035714285714285,13
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,6,0.9993788819875776,0.9875776397515528,15
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,7,1.0,0.9937888198757764,18
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,8,1.0,1.0,20
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,9,0.9946428571428572,0.9574404761904762,13
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,10,1.0,0.9347826086956521,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,11,0.9968944099378882,0.9503105590062112,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,12,0.9996894409937888,0.9782608695652174,17
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,13,0.99375,0.946875,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,14,0.9967261904761905,0.9625,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,15,0.9993788819875776,0.9596273291925466,16
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,16,0.9987577639751553,0.9968944099378882,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,17,0.9993788819875776,0.9875776397515528,17
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,18,1.0,0.975,25
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,19,0.9589285714285714,0.9418154761904762,14
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,20,0.9993788819875776,0.9720496894409938,18
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,21,0.9956521739130435,0.9192546583850931,13
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,22,0.9987577639751553,0.9596273291925466,15
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,23,0.9958333333333333,0.984375,19
+human vs mouse,TranscriptFormer (shared genes),zscore_in_fold,803,102,24,0.9889880952380952,0.921875,13
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,0,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,1,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,2,1.0,0.9968944099378882,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,3,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,4,1.0,1.0,13
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,5,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,6,1.0,0.9968944099378882,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,7,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,8,1.0,0.996875,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,9,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,10,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,11,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,12,0.999980650529208,0.9968944099378882,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,13,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,14,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,15,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,16,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,17,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,18,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,19,1.0,0.996875,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,20,1.0,0.9968944099378882,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,21,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,22,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,23,1.0,0.996875,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),log,803,1608,24,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,0,1.0,0.9984472049689441,24
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,1,0.9993227685222809,0.9875389408099688,16
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,2,0.9988583812232734,0.9875486155453648,15
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,3,0.999902950310559,0.996875,17
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,4,1.0,1.0,22
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,5,0.99982639558659,0.9906832298136645,16
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,6,0.9998452042336643,0.9937694704049844,15
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,7,0.9998645537044563,0.9906542056074766,15
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,8,1.0,1.0,17
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,9,1.0,0.9984472049689441,17
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,10,1.0,0.9984472049689441,18
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,11,0.9999613010584161,0.9968944099378882,16
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,12,0.9997484568797044,0.9937694704049844,15
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,13,0.9993206521739131,0.9860054347826087,14
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,14,1.0,0.9953416149068324,20
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,15,0.9994598973805023,0.9891304347826086,14
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,16,1.0,0.9953271028037383,16
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,17,1.0,0.9984423676012462,27
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,18,1.0,0.996875,23
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,19,0.9998447204968944,0.9937694099378882,15
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,20,0.9998842637243933,0.9953416149068324,15
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,21,1.0,0.9984423676012462,16
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,22,0.9998065052920803,0.9922215127416265,16
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,23,1.0,1.0,21
+TCGA vs METABRIC,TranscriptFormer (shared genes),zscore_in_fold,803,1608,24,1.0,0.9953416149068324,15
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,0,0.5613475177304965,0.5765957446808511,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,1,0.39081632653061227,0.44999999999999996,17
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,2,0.43503401360544214,0.4380952380952381,28
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,3,0.5557142857142858,0.5142857142857142,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,4,0.5082142857142856,0.4857142857142857,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,5,0.48794326241134756,0.5198581560283688,24
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,6,0.5693877551020408,0.5821428571428572,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,7,0.5357142857142858,0.4809523809523809,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,8,0.5046428571428572,0.5607142857142857,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,9,0.5507142857142857,0.5535714285714286,14
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,10,0.5872340425531914,0.6195035460992908,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,11,0.5210884353741496,0.47738095238095235,25
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,12,0.4224489795918367,0.45476190476190476,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,13,0.4860714285714286,0.5285714285714286,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,14,0.5203571428571427,0.5107142857142857,27
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,15,0.4468085106382979,0.43049645390070923,18
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,16,0.5214285714285714,0.5238095238095237,17
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,17,0.48299319727891155,0.4452380952380952,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,18,0.4932142857142857,0.5178571428571428,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,19,0.4932142857142857,0.46071428571428574,27
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,20,0.44361702127659575,0.45195035460992905,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,21,0.4738095238095238,0.4809523809523809,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,22,0.5523809523809524,0.555952380952381,21
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,23,0.595,0.5607142857142857,16
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),log,701,102,24,0.5310714285714286,0.55,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,0,0.5297872340425531,0.49858156028368794,15
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,1,0.4217687074829932,0.42142857142857143,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,2,0.6159863945578231,0.5880952380952381,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,3,0.53,0.4642857142857143,14
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,4,0.4596428571428572,0.5035714285714286,18
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,5,0.4819148936170213,0.498758865248227,14
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,6,0.569047619047619,0.5880952380952381,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,7,0.5214285714285715,0.5214285714285714,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,8,0.5692857142857143,0.5928571428571429,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,9,0.5185714285714286,0.5535714285714286,14
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,10,0.5570921985815603,0.5588652482269503,14
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,11,0.4574829931972788,0.5202380952380953,21
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,12,0.45578231292517,0.4476190476190476,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,13,0.4442857142857143,0.4857142857142857,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,14,0.5125,0.5107142857142857,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,15,0.521985815602837,0.4771276595744681,19
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,16,0.519047619047619,0.5285714285714286,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,17,0.44455782312925163,0.4511904761904762,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,18,0.4696428571428571,0.49642857142857144,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,19,0.5157142857142857,0.5321428571428571,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,20,0.575531914893617,0.6019503546099291,13
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,21,0.5479591836734693,0.48690476190476195,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,22,0.5054421768707482,0.5416666666666667,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,23,0.6567857142857143,0.5392857142857143,12
+negative control (TCGA vs TCGA),TranscriptFormer (shared genes),zscore_in_fold,701,102,24,0.5757142857142857,0.5714285714285714,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,0,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,1,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,2,1.0,1.0,13
+human vs mouse,TranscriptFormer (all genes),log,803,102,3,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,4,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,5,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,6,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,7,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,8,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,9,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,10,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,11,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,12,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,13,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,14,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,15,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,16,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,17,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,18,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,19,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,20,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,21,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,22,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,23,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),log,803,102,24,1.0,1.0,12
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,0,1.0,0.984472049689441,18
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,1,1.0,0.9906832298136645,22
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,2,0.9996894409937888,0.9906832298136645,20
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,3,0.9994047619047619,0.99375,14
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,4,0.9952380952380953,0.95625,14
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,5,1.0,0.9906832298136645,15
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,6,1.0,0.9968944099378882,19
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,7,1.0,0.9968944099378882,27
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,8,0.999702380952381,0.996875,24
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,9,1.0,0.990625,17
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,10,1.0,0.9968944099378882,18
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,11,0.9993788819875776,0.968944099378882,15
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,12,0.987888198757764,0.8944099378881988,14
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,13,0.9663690476190476,0.8586309523809523,13
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,14,0.9970238095238095,0.975,15
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,15,0.9975155279503105,0.984472049689441,18
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,16,0.9981366459627329,0.984472049689441,13
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,17,1.0,0.9751552795031055,17
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,18,0.9922619047619048,0.9375,16
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,19,0.9827380952380952,0.9668154761904761,25
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,20,1.0,0.9472049689440993,17
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,21,1.0,0.9161490683229814,14
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,22,0.9996894409937888,0.9347826086956521,14
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,23,1.0,0.98125,17
+human vs mouse,TranscriptFormer (all genes),zscore_in_fold,803,102,24,0.9526785714285714,0.9261904761904762,14
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,0,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,1,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,2,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,3,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,4,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,5,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,6,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,7,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,8,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,9,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,10,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,11,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,12,1.0,0.9968944099378882,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,13,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,14,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,15,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,16,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,17,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,18,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,19,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,20,1.0,0.9968944099378882,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,21,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,22,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,23,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),log,803,1608,24,1.0,1.0,12
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,0,0.9994598973805023,0.9891304347826086,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,1,0.9998645537044561,0.9906542056074766,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,2,0.9998645537044561,0.9922118380062306,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,3,0.9999805900621118,0.9937888198757764,18
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,4,1.0,1.0,20
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,5,0.9999035531036612,0.9984472049689441,18
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,6,0.999922602116832,0.9922118380062306,16
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,7,1.0,0.9968847352024922,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,8,0.9999417701863355,0.9953416149068324,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,9,0.9989130434782608,0.9906638198757765,16
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,10,1.0,0.9953416149068324,18
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,11,0.999941951587624,0.9906542056074766,16
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,12,0.9998065052920803,0.9922118380062306,18
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,13,0.9999611801242236,0.9953416149068324,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,14,0.9997864906832299,0.9922360248447205,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,15,1.0,0.9968944099378882,15
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,16,0.9996904084673285,0.9953271028037383,16
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,17,0.999922602116832,0.9906542056074766,16
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,18,0.9999805900621118,0.9968944099378882,16
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,19,1.0,1.0,15
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,20,0.9999421318621967,0.9953416149068324,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,21,0.9976587140341712,0.9860006578820069,14
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,22,0.999980650529208,0.9968847352024922,22
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,23,0.9999611801242236,0.9953222049689441,17
+TCGA vs METABRIC,TranscriptFormer (all genes),zscore_in_fold,803,1608,24,0.9998253105590061,0.9891110248447206,16
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,0,0.4446808510638298,0.41241134751773045,17
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,1,0.44829931972789117,0.45714285714285713,19
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,2,0.5034013605442177,0.555952380952381,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,3,0.54,0.525,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,4,0.4517857142857143,0.4714285714285714,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,5,0.5049645390070923,0.49858156028368794,23
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,6,0.5605442176870749,0.5154761904761904,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,7,0.486734693877551,0.5071428571428571,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,8,0.5360714285714285,0.5642857142857143,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,9,0.43964285714285717,0.43214285714285716,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,10,0.5372340425531915,0.5086879432624114,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,11,0.4476190476190476,0.4583333333333333,22
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,12,0.5340136054421769,0.5095238095238095,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,13,0.5660714285714286,0.5071428571428571,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,14,0.42107142857142854,0.44285714285714284,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,15,0.4925531914893617,0.4913120567375887,15
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,16,0.4884353741496598,0.4666666666666667,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,17,0.395578231292517,0.41547619047619044,23
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,18,0.6292857142857143,0.55,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,19,0.5282142857142857,0.5071428571428571,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,20,0.48226950354609927,0.4703900709219858,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,21,0.4768707482993197,0.5321428571428571,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,22,0.45612244897959175,0.49404761904761907,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,23,0.5575,0.5678571428571428,26
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),log,701,102,24,0.44999999999999996,0.4392857142857143,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,0,0.4148936170212766,0.30602836879432627,16
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,1,0.4204081632653061,0.43333333333333335,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,2,0.6064625850340136,0.6154761904761905,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,3,0.4267857142857142,0.475,17
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,4,0.4489285714285714,0.475,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,5,0.5652482269503546,0.5345744680851063,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,6,0.5391156462585034,0.5,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,7,0.5010204081632652,0.46904761904761905,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,8,0.5153571428571428,0.5,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,9,0.4875,0.525,20
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,10,0.4829787234042553,0.3804964539007092,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,11,0.4057823129251701,0.42619047619047623,32
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,12,0.5023809523809524,0.44166666666666665,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,13,0.53,0.4821428571428571,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,14,0.4635714285714285,0.44642857142857145,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,15,0.4893617021276596,0.48812056737588655,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,16,0.48401360544217686,0.5416666666666666,14
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,17,0.41598639455782316,0.42857142857142855,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,18,0.6117857142857143,0.5464285714285714,13
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,19,0.5878571428571429,0.5785714285714285,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,20,0.6124113475177305,0.5702127659574469,15
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,21,0.5408163265306122,0.5702380952380952,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,22,0.4775510204081632,0.5214285714285714,12
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,23,0.6371428571428571,0.6285714285714286,18
+negative control (TCGA vs TCGA),TranscriptFormer (all genes),zscore_in_fold,701,102,24,0.4760714285714286,0.5214285714285714,20

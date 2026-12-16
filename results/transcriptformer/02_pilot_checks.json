@@ -1,0 +1,11 @@
+{
+  "shape": [
+    12,
+    2048
+  ],
+  "any NaN": false,
+  "mean per-dimension SD across samples": 0.11094366759061813,
+  "mean cosine similarity, same subtype": 0.9383,
+  "mean cosine similarity, different subtype": 0.9208,
+  "max |difference| between two identical runs": 0.0
+}

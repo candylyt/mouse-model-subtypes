@@ -1,0 +1,7 @@
+features,TCGA test macro-F1,TCGA test 95% CI,METABRIC macro-F1,METABRIC 95% CI,human vs mouse AUROC (LogReg),human vs mouse AUROC (MLP),TCGA vs METABRIC AUROC (LogReg),TCGA vs METABRIC AUROC (MLP),mouse tumour calls,LR/kNN agreement (tumours),normals: median confidence,tumours: median confidence
+TranscriptFormer | raw,0.804,0.709-0.876,0.559,0.531-0.587,1.0,1.0,1.0,1.0,"{'LumB': 44, 'Basal': 35, 'Her2': 23}",0.33,0.65,0.66
+TranscriptFormer | centred,0.804,0.709-0.876,0.711,0.687-0.734,0.446,0.986,0.231,1.0,"{'LumA': 67, 'LumB': 33, 'Her2': 2}",0.63,0.85,0.83
+TranscriptFormer | standardised,0.804,0.709-0.876,0.721,0.697-0.744,0.445,0.983,0.24,1.0,"{'LumA': 68, 'LumB': 34}",0.64,0.82,0.83
+"genes, no model | raw",0.82,0.726-0.895,0.427,0.403-0.450,1.0,1.0,1.0,1.0,{'Basal': 102},0.46,1.0,1.0
+"genes, no model | centred",0.82,0.726-0.895,0.713,0.689-0.736,0.368,0.425,0.689,0.592,"{'LumA': 40, 'LumB': 36, 'Her2': 21, 'Basal': 5}",0.31,0.92,0.91
+"genes, no model | standardised",0.82,0.726-0.895,0.752,0.728-0.774,0.396,0.418,0.692,0.597,"{'LumA': 42, 'LumB': 23, 'Basal': 23, 'Her2': 14}",0.52,0.5,0.51

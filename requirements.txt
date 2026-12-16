@@ -6,3 +6,11 @@ scikit-learn==1.7.2
 matplotlib==3.10.9
 joblib==1.6.0
 openpyxl==3.1.5      # reads references/pfefferle2013_tableS1.xlsx (step 02)
+
+# only needed by scripts/transcriptformer/ (notebooks 01-04)
+anndata==0.12.2       # writes the pseudo-count .h5ad files TranscriptFormer reads
+h5py==3.15.1          # reads the model's gene vocabulary
+mygene==3.2.2         # fallback gene-symbol -> Ensembl mapping (step 01)
+umap-learn==0.5.9     # embedding picture in notebook 03
+# TranscriptFormer itself is installed by notebook 02 into its own environment, because it pins
+# its own PyTorch and Python 3.11. Do not add it here.

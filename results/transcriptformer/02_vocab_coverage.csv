@@ -1,0 +1,7 @@
+gene set,dataset,genes,in model vocabulary,share,median share of each sample's top genes in vocab
+shared,tcga,10352,10351,100.0%,100.0%
+shared,metabric,10352,10351,100.0%,100.0%
+shared,mouse,10352,10350,100.0%,100.0%
+all,tcga,19475,18212,93.5%,99.5%
+all,metabric,19176,18096,94.4%,98.9%
+all,mouse,19765,18444,93.3%,97.6%

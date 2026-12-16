@@ -1,0 +1,4 @@
+features,TCGA test F1 (orig → removed),METABRIC F1 (orig → removed),mouse calls changed,kappa orig vs removed,mouse calls after removal
+TranscriptFormer | raw,0.804 → 0.774,0.559 → 0.620,83/102,0.13,"{'LumA': 77, 'Her2': 18, 'LumB': 6, 'Basal': 1}"
+TranscriptFormer | standardised,0.804 → 0.775,0.721 → 0.613,34/102,0.18,"{'LumA': 87, 'LumB': 7, 'Her2': 7, 'Basal': 1}"
+"genes, no model | standardised",0.820 → 0.506,0.752 → 0.515,57/102,0.18,"{'LumA': 52, 'Basal': 27, 'LumB': 19, 'Her2': 4}"

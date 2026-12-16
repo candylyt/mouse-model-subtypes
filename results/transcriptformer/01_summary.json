@@ -1,0 +1,28 @@
+{
+  "gene_sets": {
+    "shared": {
+      "tcga": 10352,
+      "metabric": 10352,
+      "mouse": 10352
+    },
+    "all": {
+      "tcga": 19475,
+      "metabric": 19176,
+      "mouse": 19765
+    }
+  },
+  "samples": {
+    "tcga": 945,
+    "metabric": 1608,
+    "mouse": 110
+  },
+  "reference": "mean sorted CPM profile of TCGA TRAIN tumours, per gene set",
+  "files": [
+    "all_metabric_pseudocpm.h5ad",
+    "all_mouse_pseudocpm.h5ad",
+    "all_tcga_pseudocpm.h5ad",
+    "shared_metabric_pseudocpm.h5ad",
+    "shared_mouse_pseudocpm.h5ad",
+    "shared_tcga_pseudocpm.h5ad"
+  ]
+}

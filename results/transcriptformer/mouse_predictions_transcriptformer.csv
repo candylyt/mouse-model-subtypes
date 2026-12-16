@@ -1,0 +1,111 @@
+sample_id,model,tumor_or_normal,paper_expr_class,method,LumA,LumB,Basal,Her2,pred,confidence,knn_pred,knn_share,agree_lr_knn
+GSM1046307,p53-/-,tumor,p53null-LuminalEx,TranscriptFormer (shared),0.0,0.619,0.379,0.001,LumB,0.619,Basal,0.73,False
+GSM1046308,p53-/-,tumor,Class14Ex,TranscriptFormer (shared),0.0,0.644,0.35,0.006,LumB,0.644,Basal,1.0,False
+GSM1046309,p53-/-,tumor,Claudin-lowEx,TranscriptFormer (shared),0.0,0.985,0.015,0.0,LumB,0.985,Basal,0.73,False
+GSM1046310,p53-/-,tumor,p53null-LuminalEx,TranscriptFormer (shared),0.0,0.757,0.241,0.002,LumB,0.757,Basal,0.87,False
+GSM1046311,p53-/-,tumor,p53null-LuminalEx,TranscriptFormer (shared),0.0,0.917,0.082,0.001,LumB,0.917,Basal,0.8,False
+GSM1046312,p53-/-,tumor,p53null-LuminalEx,TranscriptFormer (shared),0.0,0.861,0.138,0.001,LumB,0.861,Basal,1.0,False
+GSM1046313,p53-/-,tumor,Squamous-likeEx,TranscriptFormer (shared),0.0,0.723,0.263,0.013,LumB,0.723,Basal,0.93,False
+GSM1046314,p18-/-,tumor,Squamous-likeEx,TranscriptFormer (shared),0.001,0.275,0.672,0.053,Basal,0.672,Basal,0.8,True
+GSM1046315,p18-/-,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.147,0.842,0.01,Basal,0.842,Basal,0.4,True
+GSM1046316,p18-/-,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.001,0.258,0.716,0.026,Basal,0.716,Basal,0.6,True
+GSM1046317,p18-/-,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.088,0.644,0.268,Basal,0.644,Her2,0.4,False
+GSM1046318,p18-/-,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.429,0.528,0.042,Basal,0.528,Basal,0.87,True
+GSM1046319,p18-/-,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.519,0.243,0.238,LumB,0.519,Basal,0.8,False
+GSM1046320,p18-/-,tumor,unassigned,TranscriptFormer (shared),0.0,0.147,0.042,0.81,Her2,0.81,Her2,0.47,True
+GSM1046321,p18-/-,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.434,0.216,0.35,LumB,0.434,Basal,0.4,False
+GSM1046322,p18-/-,tumor,Normal-likeEx,TranscriptFormer (shared),0.003,0.785,0.206,0.005,LumB,0.785,Basal,0.6,False
+GSM1046323,"p53+/-, IR",tumor,Claudin-lowEx,TranscriptFormer (shared),0.0,0.965,0.035,0.0,LumB,0.965,Basal,0.67,False
+GSM1046324,p53-/-,tumor,Claudin-lowEx,TranscriptFormer (shared),0.0,0.904,0.096,0.0,LumB,0.904,Basal,0.87,False
+GSM1046325,Normal Mammary,normal,Normal-likeEx,TranscriptFormer (shared),0.014,0.273,0.71,0.003,Basal,0.71,LumA,0.6,False
+GSM1046467,Normal Mammary,normal,Normal-likeEx,TranscriptFormer (shared),0.129,0.184,0.672,0.015,Basal,0.672,LumA,0.8,False
+GSM1046468,Normal Mammary,normal,Normal-likeEx,TranscriptFormer (shared),0.002,0.794,0.203,0.001,LumB,0.794,LumA,0.53,False
+GSM1046469,Normal Mammary,normal,Normal-likeEx,TranscriptFormer (shared),0.0,0.135,0.77,0.094,Basal,0.77,Her2,0.4,False
+GSM1046470,Normal Mammary,normal,Normal-likeEx,TranscriptFormer (shared),0.0,0.125,0.585,0.289,Basal,0.585,Her2,0.4,False
+GSM1046471,Normal Mammary,normal,Normal-likeEx,TranscriptFormer (shared),0.0,0.143,0.61,0.248,Basal,0.61,Her2,0.4,False
+GSM1046472,C3 Tag,tumor,C3TagEx,TranscriptFormer (shared),0.0,0.586,0.409,0.005,LumB,0.586,Basal,0.93,False
+GSM1046473,C3 Tag,tumor,C3TagEx,TranscriptFormer (shared),0.0,0.947,0.053,0.0,LumB,0.947,Basal,1.0,False
+GSM1046474,C3 Tag,tumor,Claudin-lowEx,TranscriptFormer (shared),0.0,0.989,0.011,0.0,LumB,0.989,Basal,0.93,False
+GSM1046475,C3 Tag,tumor,C3TagEx,TranscriptFormer (shared),0.0,0.312,0.683,0.006,Basal,0.683,Basal,1.0,True
+GSM1046476,C3 Tag,tumor,C3TagEx,TranscriptFormer (shared),0.0,0.313,0.672,0.015,Basal,0.672,Basal,0.93,True
+GSM1046477,MMTV Aib1,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.164,0.684,0.152,Basal,0.684,Her2,0.4,False
+GSM1046478,MMTV Aib1,tumor,unassigned,TranscriptFormer (shared),0.0,0.134,0.651,0.215,Basal,0.651,LumA,0.33,False
+GSM1046479,MMTV Aib1,tumor,MycEx,TranscriptFormer (shared),0.0,0.075,0.32,0.605,Her2,0.605,Her2,0.4,True
+GSM1046480,MMTV Aib1,tumor,Claudin-lowEx,TranscriptFormer (shared),0.0,0.073,0.431,0.496,Her2,0.496,Her2,0.4,True
+GSM1046481,MMTV Aib1,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.141,0.574,0.285,Basal,0.574,Her2,0.4,False
+GSM1046482,MMTV Aib1,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.3,0.542,0.158,Basal,0.542,Her2,0.4,False
+GSM1046483,MMTV Aib1,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.13,0.501,0.369,Basal,0.501,Basal,0.4,True
+GSM1046484,MMTV Aib1,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.137,0.522,0.341,Basal,0.522,Basal,0.33,True
+GSM1046485,MMTV Aib1,tumor,MycEx,TranscriptFormer (shared),0.0,0.173,0.56,0.267,Basal,0.56,Basal,0.4,True
+GSM1046486,MMTV FGF3,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.058,0.522,0.42,Basal,0.522,Basal,0.4,True
+GSM1046487,MMTV FGF3,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.06,0.607,0.333,Basal,0.607,Her2,0.4,False
+GSM1046488,MMTV FGF3,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.081,0.637,0.282,Basal,0.637,Her2,0.4,False
+GSM1046489,MMTV FGF3,tumor,Erbb2-likeEx,TranscriptFormer (shared),0.0,0.149,0.748,0.103,Basal,0.748,Basal,0.4,True
+GSM1046490,MMTV FGF3,tumor,Wnt1-LateEx,TranscriptFormer (shared),0.0,0.113,0.656,0.231,Basal,0.656,Her2,0.4,False
+GSM1046491,MMTV HRAS,tumor,NeuEx,TranscriptFormer (shared),0.0,0.093,0.645,0.263,Basal,0.645,Her2,0.4,False
+GSM1046492,MMTV HRAS,tumor,NeuEx,TranscriptFormer (shared),0.0,0.049,0.545,0.405,Basal,0.545,Her2,0.4,False
+GSM1046493,MMTV HRAS,tumor,Class8Ex,TranscriptFormer (shared),0.0,0.446,0.104,0.45,Her2,0.45,Basal,0.47,False
+GSM1046494,MMTV HRAS,tumor,unassigned,TranscriptFormer (shared),0.0,0.051,0.545,0.404,Basal,0.545,LumA,0.4,False
+GSM1046495,MMTV HRAS,tumor,NeuEx,TranscriptFormer (shared),0.0,0.224,0.042,0.734,Her2,0.734,Her2,0.4,True
+GSM1046496,MMTV HRAS,tumor,NeuEx,TranscriptFormer (shared),0.0,0.264,0.013,0.723,Her2,0.723,Her2,0.47,True
+GSM1046497,MMTV HRAS,tumor,NeuEx,TranscriptFormer (shared),0.0,0.208,0.056,0.736,Her2,0.736,Her2,0.47,True
+GSM1046498,MMTV HRAS,tumor,Class8Ex,TranscriptFormer (shared),0.0,0.839,0.151,0.01,LumB,0.839,Basal,0.6,False
+GSM1046700,MMTV Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.644,0.132,0.225,LumB,0.644,Her2,0.53,False
+GSM1046702,MMTV Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.887,0.064,0.049,LumB,0.887,Basal,0.47,False
+GSM1046704,MMTV Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.721,0.208,0.071,LumB,0.721,Her2,0.53,False
+GSM1046707,MMTV Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.91,0.087,0.004,LumB,0.91,Basal,0.4,False
+GSM1046710,MMTV Myc,tumor,Class8Ex,TranscriptFormer (shared),0.0,0.459,0.54,0.0,Basal,0.54,Basal,0.8,True
+GSM1046714,MMTV Neu,tumor,NeuEx,TranscriptFormer (shared),0.0,0.106,0.037,0.858,Her2,0.858,Basal,0.33,False
+GSM1046717,MMTV Neu,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.187,0.45,0.363,Basal,0.45,Her2,0.4,False
+GSM1046720,MMTV PyMT,tumor,unassigned,TranscriptFormer (shared),0.0,0.256,0.236,0.507,Her2,0.507,Her2,0.4,True
+GSM1046723,MMTV PyMT,tumor,unassigned,TranscriptFormer (shared),0.0,0.154,0.287,0.56,Her2,0.56,Her2,0.4,True
+GSM1046725,MMTV PyMT,tumor,PyMTEx,TranscriptFormer (shared),0.0,0.215,0.04,0.745,Her2,0.745,Her2,0.47,True
+GSM1046728,MMTV PyMT,tumor,PyMTEx,TranscriptFormer (shared),0.0,0.507,0.042,0.451,LumB,0.507,Her2,0.6,False
+GSM1046730,MMTV PyMT,tumor,PyMTEx,TranscriptFormer (shared),0.0,0.721,0.037,0.243,LumB,0.721,Her2,0.47,False
+GSM1046733,MMTV PyMT,tumor,PyMTEx,TranscriptFormer (shared),0.0,0.415,0.035,0.549,Her2,0.549,Basal,0.4,False
+GSM1046736,MMTV PyMT,tumor,PyMTEx,TranscriptFormer (shared),0.0,0.367,0.061,0.572,Her2,0.572,Her2,0.4,True
+GSM1046738,MMTV PyMT,tumor,unassigned,TranscriptFormer (shared),0.0,0.12,0.534,0.346,Basal,0.534,Her2,0.4,False
+GSM1046741,MMTV Wnt1,tumor,Wnt1-EarlyEx,TranscriptFormer (shared),0.0,0.275,0.681,0.044,Basal,0.681,Basal,0.73,True
+GSM1046744,MMTV Wnt1,tumor,Wnt1-EarlyEx,TranscriptFormer (shared),0.0,0.105,0.69,0.204,Basal,0.69,LumA,0.33,False
+GSM1046747,MMTV Wnt1,tumor,Wnt1-LateEx,TranscriptFormer (shared),0.0,0.222,0.61,0.167,Basal,0.61,Her2,0.4,False
+GSM1046749,MMTV Wnt1,tumor,Wnt1-EarlyEx,TranscriptFormer (shared),0.0,0.199,0.737,0.064,Basal,0.737,Basal,0.8,True
+GSM1046752,MMTV Wnt1,tumor,Wnt1-EarlyEx,TranscriptFormer (shared),0.0,0.029,0.385,0.586,Her2,0.586,Her2,0.4,True
+GSM1046755,MMTV Wnt1,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.052,0.374,0.574,Her2,0.574,Basal,0.4,False
+GSM1046757,MMTV Neu,tumor,NeuEx,TranscriptFormer (shared),0.0,0.251,0.082,0.667,Her2,0.667,Her2,0.47,True
+GSM1046761,MMTV Neu,tumor,NeuEx,TranscriptFormer (shared),0.0,0.543,0.06,0.396,LumB,0.543,Basal,0.4,False
+GSM1046766,MMTV Neu,tumor,NeuEx,TranscriptFormer (shared),0.0,0.679,0.02,0.301,LumB,0.679,Her2,0.47,False
+GSM1046769,MMTV Neu,tumor,Normal-likeEx,TranscriptFormer (shared),0.005,0.747,0.243,0.006,LumB,0.747,Basal,0.53,False
+GSM1046774,MMTV PyMT,tumor,unassigned,TranscriptFormer (shared),0.0,0.344,0.083,0.574,Her2,0.574,Basal,0.53,False
+GSM1046778,MMTV PyMT,tumor,unassigned,TranscriptFormer (shared),0.0,0.506,0.21,0.284,LumB,0.506,Basal,0.6,False
+GSM1046781,MMTV Wnt1,tumor,Wnt1-EarlyEx,TranscriptFormer (shared),0.0,0.675,0.316,0.009,LumB,0.675,Basal,0.8,False
+GSM1046784,MMTV Wnt1,tumor,Wnt1-EarlyEx,TranscriptFormer (shared),0.0,0.443,0.533,0.023,Basal,0.533,Basal,0.8,True
+GSM1046927,Mammary Normal Lactating,normal,Normal-likeEx,TranscriptFormer (shared),0.0,0.099,0.62,0.281,Basal,0.62,Her2,0.4,False
+GSM1046928,Mammary Normal Lactating,normal,Normal-likeEx,TranscriptFormer (shared),0.0,0.08,0.634,0.286,Basal,0.634,Her2,0.4,False
+GSM1046929,Wap Myc,tumor,Class8Ex,TranscriptFormer (shared),0.0,0.127,0.161,0.712,Her2,0.712,Her2,0.4,True
+GSM1046930,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.155,0.08,0.765,Her2,0.765,Her2,0.53,True
+GSM1046931,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.895,0.082,0.023,LumB,0.895,Her2,0.53,False
+GSM1046932,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.947,0.026,0.027,LumB,0.947,Her2,0.4,False
+GSM1046933,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.791,0.022,0.187,LumB,0.791,Her2,0.6,False
+GSM1046934,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.196,0.168,0.636,Her2,0.636,Her2,0.67,True
+GSM1046935,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.119,0.479,0.402,Basal,0.479,LumA,0.33,False
+GSM1046936,Wap Myc,tumor,MycEx,TranscriptFormer (shared),0.0,0.076,0.597,0.328,Basal,0.597,Her2,0.4,False
+GSM1046937,Rb,tumor,Normal-likeEx,TranscriptFormer (shared),0.002,0.217,0.038,0.743,Her2,0.743,Her2,0.6,True
+GSM1046938,PIK3CA,tumor,Squamous-likeEx,TranscriptFormer (shared),0.0,0.679,0.32,0.001,LumB,0.679,Basal,0.87,False
+GSM1046939,PIK3CA,tumor,Squamous-likeEx,TranscriptFormer (shared),0.0,0.367,0.618,0.014,Basal,0.618,Basal,0.8,True
+GSM1046940,PIK3CA,tumor,Class8Ex,TranscriptFormer (shared),0.0,0.815,0.184,0.0,LumB,0.815,Basal,0.93,False
+GSM1046941,PIK3CA,tumor,Squamous-likeEx,TranscriptFormer (shared),0.01,0.731,0.243,0.016,LumB,0.731,Basal,0.67,False
+GSM1046942,PIK3CA,tumor,Normal-likeEx,TranscriptFormer (shared),0.0,0.385,0.13,0.484,Her2,0.484,Basal,0.33,False
+GSM1046943,PIK3CA,tumor,Squamous-likeEx,TranscriptFormer (shared),0.002,0.584,0.414,0.0,LumB,0.584,Basal,0.87,False
+GSM1046944,PIK3CA,tumor,Squamous-likeEx,TranscriptFormer (shared),0.0,0.37,0.628,0.002,Basal,0.628,Basal,0.93,True
+GSM1046945,PIK3CA,tumor,Class14Ex,TranscriptFormer (shared),0.009,0.578,0.38,0.033,LumB,0.578,Basal,0.6,False
+GSM1046946,PIK3CA,tumor,Class14Ex,TranscriptFormer (shared),0.001,0.588,0.229,0.182,LumB,0.588,Basal,0.53,False
+GSM1046947,PIK3CA,tumor,Class14Ex,TranscriptFormer (shared),0.008,0.152,0.661,0.178,Basal,0.661,Basal,0.4,True
+GSM1046948,PIK3CA,tumor,Class14Ex,TranscriptFormer (shared),0.0,0.753,0.156,0.091,LumB,0.753,Basal,0.73,False
+GSM1046949,PIK3CA,tumor,Class14Ex,TranscriptFormer (shared),0.001,0.339,0.309,0.351,Her2,0.351,Basal,0.53,False
+GSM1046950,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.0,0.918,0.034,0.048,LumB,0.918,Basal,0.47,False
+GSM1046951,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.0,0.85,0.077,0.073,LumB,0.85,Basal,0.6,False
+GSM1046952,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.0,0.972,0.027,0.0,LumB,0.972,Her2,0.53,False
+GSM1046953,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.001,0.897,0.086,0.016,LumB,0.897,Basal,0.67,False
+GSM1046954,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.0,0.86,0.077,0.062,LumB,0.86,Basal,0.6,False
+GSM1046955,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.001,0.94,0.056,0.002,LumB,0.94,Basal,0.53,False
+GSM1046956,STAT1-/-,tumor,Stat1Ex,TranscriptFormer (shared),0.003,0.485,0.187,0.326,LumB,0.485,Basal,0.4,False

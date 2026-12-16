@@ -1,0 +1,14 @@
+setting,macro_F1,auPR_LumA,auPR_LumB,auPR_Basal,auPR_Her2
+Centroid | TCGA test,0.81,0.974,0.805,0.989,0.863
+Centroid | METABRIC,0.757,0.922,0.774,0.952,0.763
+LogReg | TCGA test,0.875,0.987,0.911,0.997,0.881
+LogReg | METABRIC,0.766,0.947,0.815,0.96,0.783
+MLP | TCGA test,0.886,0.986,0.899,0.995,0.917
+MLP | METABRIC,0.801,0.947,0.836,0.944,0.783
+DANN | TCGA test,0.854,0.972,0.869,0.996,0.872
+DANN | METABRIC,0.804,0.89,0.846,0.909,0.764
+DANN-mouse | TCGA test,0.801,0.926,0.806,0.923,0.645
+TranscriptFormer (shared) | TCGA test,0.804,0.975,0.832,0.989,0.804
+TranscriptFormer (shared) | METABRIC,0.559,0.86,0.701,0.924,0.577
+"genes, no model (shared) | TCGA test",0.82,0.971,0.784,0.992,0.707
+"genes, no model (shared) | METABRIC",0.427,0.814,0.611,0.874,0.606

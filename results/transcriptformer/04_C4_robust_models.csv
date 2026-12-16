@@ -1,0 +1,16 @@
+model,n,consensus,methods agreeing,per-method calls,composition-robust,basal - luminal markers,marker-consistent,ROBUST,Pfefferle (tumours' counterparts),agrees with Pfefferle
+p18-/-,9,LumA,5/5,"Centro LumA, LogReg LumA, DANN LumA, MLP LumA, Transc LumA",0.72,-0.28,True,True,Her2 5 / none 2 / Normal-like 2,False
+STAT1-/-,7,LumA,3/5,"Centro Her2, LogReg LumA, DANN Basal, MLP LumA, Transc LumA",0.79,-1.41,True,True,none 7,
+PIK3CA,12,LumA,4/5,"Centro LumA, LogReg LumA, DANN Basal, MLP LumA, Transc LumA",0.67,0.27,False,False,none 6 / Normal-like 6,
+MMTV PyMT,10,LumB,4/5,"Centro LumB, LogReg LumA, DANN LumB, MLP LumB, Transc LumB",0.4,-0.54,True,False,none 10,
+MMTV Aib1,9,LumA,5/5,"Centro LumA, LogReg LumA, DANN LumA, MLP LumA, Transc LumA",0.78,0.71,False,False,Her2 4 / Basal or LumB 2 / Normal-like 1 / none 1 / Claudin-low 1,False
+MMTV HRAS,8,LumA,5/5,"Centro LumA, LogReg LumA, DANN LumA, MLP LumA, Transc LumA",0.56,-0.67,True,False,LumA 5 / none 3,True
+MMTV Wnt1,8,LumA,4/5,"Centro LumA, LogReg LumA, DANN tie, MLP LumA, Transc LumA",0.62,1.44,False,False,none 7 / Normal-like 1,
+Wap Myc,8,LumB,5/5,"Centro LumB, LogReg LumB, DANN LumB, MLP LumB, Transc LumB",0.38,-0.18,True,False,Basal or LumB 7 / none 1,True
+p53-/-,8,LumB,3/5,"Centro Basal, LogReg LumB, DANN Basal, MLP LumB, Transc LumB",0.19,0.19,False,False,none 5 / Claudin-low 2 / Normal-like 1,
+MMTV Neu,6,LumA,2/5,"Centro tie, LogReg LumA, DANN tie, MLP Her2, Transc LumA",0.58,-0.85,True,False,LumA 4 / Normal-like 2,True
+C3 Tag,5,LumB,3/5,"Centro Basal, LogReg LumB, DANN Her2, MLP LumB, Transc LumB",0.1,0.32,False,False,Basal 4 / Claudin-low 1,False
+MMTV FGF3,5,LumA,5/5,"Centro LumA, LogReg LumA, DANN LumA, MLP LumA, Transc LumA",0.7,1.15,False,False,Normal-like 2 / Her2 2 / none 1,
+MMTV Myc,5,LumB,2/5,"Centro Basal, LogReg LumA, DANN Her2, MLP LumB, Transc LumB",0.4,-0.6,True,False,Basal or LumB 4 / none 1,True
+Rb,1,LumA,5/5,"Centro LumA, LogReg LumA, DANN LumA, MLP LumA, Transc LumA",1.0,-0.76,True,False,Normal-like 1,
+"p53+/-, IR",1,LumB,4/5,"Centro LumA, LogReg LumB, DANN LumB, MLP LumB, Transc LumB",1.0,-0.37,True,False,Claudin-low 1,

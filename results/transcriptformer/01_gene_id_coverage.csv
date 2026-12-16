@@ -1,0 +1,7 @@
+gene set,dataset,genes in table,genes with Ensembl ID,missing values after mapping
+shared,tcga,20511,10352,0.0%
+shared,metabric,20385,10352,0.0%
+shared,mouse,24325,10352,0.0%
+all,tcga,20511,19475,0.0%
+all,metabric,20385,19176,0.0%
+all,mouse,24325,19765,11.5%

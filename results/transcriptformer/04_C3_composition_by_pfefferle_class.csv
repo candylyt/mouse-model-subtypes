@@ -1,0 +1,16 @@
+Pfefferle class,n,counterpart,immune,stromal,adipocyte,epithelial,"calls (5 main methods, pooled)"
+Normal-likeEx,10,Normal-like,0.34,0.6,0.88,-0.25,LumA 49 / Basal 1
+Wnt1-LateEx,2,none,0.03,0.58,0.86,-0.78,LumA 10
+Erbb2-likeEx,11,Her2,0.08,0.51,0.65,-0.7,LumA 47 / LumB 5 / Her2 2 / Basal 1
+unassigned,8,none,-0.17,-0.2,0.21,0.1,LumA 29 / LumB 5 / Basal 4 / Her2 2
+Wnt1-EarlyEx,6,none,-0.07,-0.13,-0.06,0.11,LumA 17 / Basal 10 / LumB 3
+NeuEx,9,LumA,-0.04,-0.48,-0.17,-0.29,LumA 30 / Her2 6 / LumB 5 / Basal 4
+PyMTEx,5,none,-0.05,-0.31,-0.22,0.43,LumB 21 / Basal 2 / LumA 2
+Class8Ex,5,none,0.21,-0.16,-0.4,0.2,LumA 19 / Basal 5 / LumB 1
+Stat1Ex,7,none,0.15,-0.21,-0.51,1.07,LumA 20 / Her2 6 / LumB 5 / Basal 4
+Class14Ex,6,Normal-like,0.01,-0.34,-0.53,0.94,LumA 23 / Basal 5 / Her2 2
+Squamous-likeEx,7,none,-0.33,-0.5,-0.58,0.2,Basal 16 / LumA 16 / LumB 2 / Her2 1
+MycEx,13,Basal or LumB,-0.12,-0.43,-0.65,0.14,LumB 34 / LumA 23 / Basal 4 / Her2 4
+Claudin-lowEx,5,Claudin-low,0.14,0.36,-0.72,-0.99,LumB 16 / LumA 6 / Her2 2 / Basal 1
+p53null-LuminalEx,4,none,-0.49,-0.65,-0.78,-0.17,LumB 12 / Basal 7 / Her2 1
+C3TagEx,4,Basal,-0.17,-0.18,-0.97,0.16,LumB 11 / Basal 4 / Her2 3 / LumA 2

@@ -1,0 +1,3 @@
+features,comparable tumours,stable,flipped,stable: agree with Pfefferle,flipped: agree BEFORE removal,flipped: agree AFTER removal,flipped: moved to
+TranscriptFormer (standardised),37,20,17,5/20,11/17,1/17,"{'LumA': 13, 'Her2': 3, 'LumB': 1}"
+"genes, no model (standardised)",37,15,22,4/15,6/22,11/22,"{'Basal': 10, 'LumA': 5, 'LumB': 5, 'Her2': 2}"

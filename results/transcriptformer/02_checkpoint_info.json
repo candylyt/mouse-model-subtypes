@@ -1,0 +1,10 @@
+{
+  "model": "tf-exemplar",
+  "seq_len": 2047,
+  "aux_col": "assay",
+  "assays": [
+    "unknown",
+    "Smart-seq"
+  ],
+  "vocab_size": 110284
+}

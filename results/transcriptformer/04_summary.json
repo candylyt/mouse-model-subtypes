@@ -1,0 +1,373 @@
+{
+  "A_standardisation": {
+    "TranscriptFormer | raw": {
+      "TCGA test macro-F1": 0.804,
+      "METABRIC macro-F1": 0.559,
+      "human vs mouse AUROC (MLP)": 1.0,
+      "TCGA vs METABRIC AUROC (MLP)": 1.0,
+      "LR/kNN agreement (tumours)": 0.33
+    },
+    "TranscriptFormer | centred": {
+      "TCGA test macro-F1": 0.804,
+      "METABRIC macro-F1": 0.711,
+      "human vs mouse AUROC (MLP)": 0.986,
+      "TCGA vs METABRIC AUROC (MLP)": 1.0,
+      "LR/kNN agreement (tumours)": 0.63
+    },
+    "TranscriptFormer | standardised": {
+      "TCGA test macro-F1": 0.804,
+      "METABRIC macro-F1": 0.721,
+      "human vs mouse AUROC (MLP)": 0.983,
+      "TCGA vs METABRIC AUROC (MLP)": 1.0,
+      "LR/kNN agreement (tumours)": 0.64
+    },
+    "genes, no model | raw": {
+      "TCGA test macro-F1": 0.82,
+      "METABRIC macro-F1": 0.427,
+      "human vs mouse AUROC (MLP)": 1.0,
+      "TCGA vs METABRIC AUROC (MLP)": 1.0,
+      "LR/kNN agreement (tumours)": 0.46
+    },
+    "genes, no model | centred": {
+      "TCGA test macro-F1": 0.82,
+      "METABRIC macro-F1": 0.713,
+      "human vs mouse AUROC (MLP)": 0.425,
+      "TCGA vs METABRIC AUROC (MLP)": 0.592,
+      "LR/kNN agreement (tumours)": 0.31
+    },
+    "genes, no model | standardised": {
+      "TCGA test macro-F1": 0.82,
+      "METABRIC macro-F1": 0.752,
+      "human vs mouse AUROC (MLP)": 0.418,
+      "TCGA vs METABRIC AUROC (MLP)": 0.597,
+      "LR/kNN agreement (tumours)": 0.52
+    }
+  },
+  "B1_mouse_normal_vs_tumour": {
+    "immune": {
+      "normal (median)": 0.09000000357627869,
+      "tumour (median)": -0.07999999821186066,
+      "Mann-Whitney p": 0.021
+    },
+    "stromal": {
+      "normal (median)": 0.7300000190734863,
+      "tumour (median)": -0.17000000178813934,
+      "Mann-Whitney p": 6e-06
+    },
+    "adipocyte": {
+      "normal (median)": 0.7099999785423279,
+      "tumour (median)": -0.20999999344348907,
+      "Mann-Whitney p": 0.0017
+    },
+    "epithelial": {
+      "normal (median)": -0.6399999856948853,
+      "tumour (median)": 0.15000000596046448,
+      "Mann-Whitney p": 0.0049
+    }
+  },
+  "B2_composition_skill": {
+    "HUMAN true subtype | TCGA": {
+      "n": 945,
+      "classes": 4,
+      "skill": 0.281,
+      "perm p": 0.005
+    },
+    "HUMAN true subtype | METABRIC": {
+      "n": 1608,
+      "classes": 4,
+      "skill": 0.279,
+      "perm p": 0.005
+    },
+    "MOUSE calls | Centroid": {
+      "n": 102,
+      "classes": 4,
+      "skill": 0.385,
+      "perm p": 0.005
+    },
+    "MOUSE calls | LogReg": {
+      "n": 100,
+      "classes": 2,
+      "skill": 0.503,
+      "perm p": 0.005
+    },
+    "MOUSE calls | DANN": {
+      "n": 102,
+      "classes": 4,
+      "skill": 0.311,
+      "perm p": 0.005
+    },
+    "MOUSE calls | MLP": {
+      "n": 102,
+      "classes": 4,
+      "skill": 0.315,
+      "perm p": 0.005
+    },
+    "MOUSE calls | Centroid (rank input)": {
+      "n": 99,
+      "classes": 3,
+      "skill": 0.135,
+      "perm p": 0.19
+    },
+    "MOUSE calls | LogReg (rank input)": {
+      "n": 102,
+      "classes": 4,
+      "skill": 0.41,
+      "perm p": 0.005
+    },
+    "MOUSE calls | TranscriptFormer": {
+      "n": 102,
+      "classes": 3,
+      "skill": 0.259,
+      "perm p": 0.005
+    },
+    "MOUSE calls | TranscriptFormer (standardised)": {
+      "n": 102,
+      "classes": 2,
+      "skill": 0.618,
+      "perm p": 0.005
+    }
+  },
+  "B4_composition_removed": {
+    "TranscriptFormer | raw": {
+      "TCGA test F1 (orig \u2192 removed)": "0.804 \u2192 0.774",
+      "METABRIC F1 (orig \u2192 removed)": "0.559 \u2192 0.620",
+      "mouse calls changed": "83/102",
+      "kappa orig vs removed": 0.13
+    },
+    "TranscriptFormer | standardised": {
+      "TCGA test F1 (orig \u2192 removed)": "0.804 \u2192 0.775",
+      "METABRIC F1 (orig \u2192 removed)": "0.721 \u2192 0.613",
+      "mouse calls changed": "34/102",
+      "kappa orig vs removed": 0.18
+    },
+    "genes, no model | standardised": {
+      "TCGA test F1 (orig \u2192 removed)": "0.820 \u2192 0.506",
+      "METABRIC F1 (orig \u2192 removed)": "0.752 \u2192 0.515",
+      "mouse calls changed": "57/102",
+      "kappa orig vs removed": 0.18
+    }
+  },
+  "C1_pfefferle_agreement": {
+    "Centroid": {
+      "n": 37,
+      "agreement": 0.49,
+      "chance": 0.33,
+      "p (better than chance)": 0.02
+    },
+    "LogReg": {
+      "n": 37,
+      "agreement": 0.43,
+      "chance": 0.27,
+      "p (better than chance)": 0.002
+    },
+    "DANN": {
+      "n": 37,
+      "agreement": 0.32,
+      "chance": 0.33,
+      "p (better than chance)": 0.603
+    },
+    "MLP": {
+      "n": 37,
+      "agreement": 0.32,
+      "chance": 0.3,
+      "p (better than chance)": 0.428
+    },
+    "Centroid (rank input)": {
+      "n": 37,
+      "agreement": 0.41,
+      "chance": 0.44,
+      "p (better than chance)": 0.87
+    },
+    "LogReg (rank input)": {
+      "n": 37,
+      "agreement": 0.38,
+      "chance": 0.32,
+      "p (better than chance)": 0.287
+    },
+    "TranscriptFormer": {
+      "n": 37,
+      "agreement": 0.32,
+      "chance": 0.38,
+      "p (better than chance)": 0.855
+    },
+    "TranscriptFormer (standardised)": {
+      "n": 37,
+      "agreement": 0.43,
+      "chance": 0.28,
+      "p (better than chance)": 0.007
+    },
+    "genes, no model (standardised)": {
+      "n": 37,
+      "agreement": 0.27,
+      "chance": 0.32,
+      "p (better than chance)": 0.812
+    },
+    "TranscriptFormer (standardised), composition removed": {
+      "n": 37,
+      "agreement": 0.16,
+      "chance": 0.26,
+      "p (better than chance)": 0.992
+    },
+    "genes, no model (standardised), composition removed": {
+      "n": 37,
+      "agreement": 0.41,
+      "chance": 0.32,
+      "p (better than chance)": 0.164
+    }
+  },
+  "C2_stability_vs_pfefferle": {
+    "TranscriptFormer (standardised)": {
+      "comparable tumours": 37,
+      "stable": 20,
+      "flipped": 17,
+      "stable: agree with Pfefferle": "5/20",
+      "flipped: agree BEFORE removal": "11/17",
+      "flipped: agree AFTER removal": "1/17"
+    },
+    "genes, no model (standardised)": {
+      "comparable tumours": 37,
+      "stable": 15,
+      "flipped": 22,
+      "stable: agree with Pfefferle": "4/15",
+      "flipped: agree BEFORE removal": "6/22",
+      "flipped: agree AFTER removal": "11/22"
+    }
+  },
+  "C4_robust_models": {
+    "p18-/-": {
+      "n": 9,
+      "consensus": "LumA",
+      "methods agreeing": "5/5",
+      "composition-robust": 0.72,
+      "marker-consistent": true,
+      "ROBUST": true,
+      "agrees with Pfefferle": false
+    },
+    "STAT1-/-": {
+      "n": 7,
+      "consensus": "LumA",
+      "methods agreeing": "3/5",
+      "composition-robust": 0.79,
+      "marker-consistent": true,
+      "ROBUST": true,
+      "agrees with Pfefferle": NaN
+    },
+    "PIK3CA": {
+      "n": 12,
+      "consensus": "LumA",
+      "methods agreeing": "4/5",
+      "composition-robust": 0.67,
+      "marker-consistent": false,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    },
+    "MMTV PyMT": {
+      "n": 10,
+      "consensus": "LumB",
+      "methods agreeing": "4/5",
+      "composition-robust": 0.4,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    },
+    "MMTV Aib1": {
+      "n": 9,
+      "consensus": "LumA",
+      "methods agreeing": "5/5",
+      "composition-robust": 0.78,
+      "marker-consistent": false,
+      "ROBUST": false,
+      "agrees with Pfefferle": false
+    },
+    "MMTV HRAS": {
+      "n": 8,
+      "consensus": "LumA",
+      "methods agreeing": "5/5",
+      "composition-robust": 0.56,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": true
+    },
+    "MMTV Wnt1": {
+      "n": 8,
+      "consensus": "LumA",
+      "methods agreeing": "4/5",
+      "composition-robust": 0.62,
+      "marker-consistent": false,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    },
+    "Wap Myc": {
+      "n": 8,
+      "consensus": "LumB",
+      "methods agreeing": "5/5",
+      "composition-robust": 0.38,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": true
+    },
+    "p53-/-": {
+      "n": 8,
+      "consensus": "LumB",
+      "methods agreeing": "3/5",
+      "composition-robust": 0.19,
+      "marker-consistent": false,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    },
+    "MMTV Neu": {
+      "n": 6,
+      "consensus": "LumA",
+      "methods agreeing": "2/5",
+      "composition-robust": 0.58,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": true
+    },
+    "C3 Tag": {
+      "n": 5,
+      "consensus": "LumB",
+      "methods agreeing": "3/5",
+      "composition-robust": 0.1,
+      "marker-consistent": false,
+      "ROBUST": false,
+      "agrees with Pfefferle": false
+    },
+    "MMTV FGF3": {
+      "n": 5,
+      "consensus": "LumA",
+      "methods agreeing": "5/5",
+      "composition-robust": 0.7,
+      "marker-consistent": false,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    },
+    "MMTV Myc": {
+      "n": 5,
+      "consensus": "LumB",
+      "methods agreeing": "2/5",
+      "composition-robust": 0.4,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": true
+    },
+    "Rb": {
+      "n": 1,
+      "consensus": "LumA",
+      "methods agreeing": "5/5",
+      "composition-robust": 1.0,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    },
+    "p53+/-, IR": {
+      "n": 1,
+      "consensus": "LumB",
+      "methods agreeing": "4/5",
+      "composition-robust": 1.0,
+      "marker-consistent": true,
+      "ROBUST": false,
+      "agrees with Pfefferle": NaN
+    }
+  }
+}

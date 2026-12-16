@@ -1,0 +1,14 @@
+order,L,assay,cv_macro_F1,sd
+random,3000,unknown,0.835,0.05
+(no model) genes,10000,-,0.834,0.036
+random,30000,unknown,0.815,0.051
+sorted,3000,unknown,0.805,0.059
+random,10000,unknown,0.803,0.06
+sorted,30000,unknown,0.786,0.039
+random,3000,Smart-seq,0.781,0.047
+sorted,10000,unknown,0.777,0.041
+random,30000,Smart-seq,0.777,0.082
+sorted,3000,Smart-seq,0.772,0.024
+random,10000,Smart-seq,0.76,0.042
+sorted,10000,Smart-seq,0.752,0.031
+sorted,30000,Smart-seq,0.744,0.019

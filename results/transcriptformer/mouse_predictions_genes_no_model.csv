@@ -1,0 +1,111 @@
+sample_id,model,tumor_or_normal,paper_expr_class,method,LumA,LumB,Basal,Her2,pred,confidence,knn_pred,knn_share,agree_lr_knn
+GSM1046307,p53-/-,tumor,p53null-LuminalEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046308,p53-/-,tumor,Class14Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046309,p53-/-,tumor,Claudin-lowEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.87,True
+GSM1046310,p53-/-,tumor,p53null-LuminalEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.4,False
+GSM1046311,p53-/-,tumor,p53null-LuminalEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.4,False
+GSM1046312,p53-/-,tumor,p53null-LuminalEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046313,p53-/-,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.93,True
+GSM1046314,p18-/-,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.53,False
+GSM1046315,p18-/-,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046316,p18-/-,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.47,True
+GSM1046317,p18-/-,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.53,False
+GSM1046318,p18-/-,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.4,False
+GSM1046319,p18-/-,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.4,False
+GSM1046320,p18-/-,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046321,p18-/-,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.6,False
+GSM1046322,p18-/-,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False
+GSM1046323,"p53+/-, IR",tumor,Claudin-lowEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046324,p53-/-,tumor,Claudin-lowEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.87,True
+GSM1046325,Normal Mammary,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046467,Normal Mammary,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.87,False
+GSM1046468,Normal Mammary,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046469,Normal Mammary,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046470,Normal Mammary,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False
+GSM1046471,Normal Mammary,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.47,True
+GSM1046472,C3 Tag,tumor,C3TagEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.8,True
+GSM1046473,C3 Tag,tumor,C3TagEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,1.0,True
+GSM1046474,C3 Tag,tumor,Claudin-lowEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.73,True
+GSM1046475,C3 Tag,tumor,C3TagEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.73,True
+GSM1046476,C3 Tag,tumor,C3TagEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.73,True
+GSM1046477,MMTV Aib1,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.53,False
+GSM1046478,MMTV Aib1,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.33,False
+GSM1046479,MMTV Aib1,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.8,False
+GSM1046480,MMTV Aib1,tumor,Claudin-lowEx,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,LumA,0.47,False
+GSM1046481,MMTV Aib1,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046482,MMTV Aib1,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.53,False
+GSM1046483,MMTV Aib1,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046484,MMTV Aib1,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.47,True
+GSM1046485,MMTV Aib1,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.33,True
+GSM1046486,MMTV FGF3,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.33,False
+GSM1046487,MMTV FGF3,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046488,MMTV FGF3,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,0.975,0.025,Basal,0.975,Basal,0.6,True
+GSM1046489,MMTV FGF3,tumor,Erbb2-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.73,True
+GSM1046490,MMTV FGF3,tumor,Wnt1-LateEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.93,True
+GSM1046491,MMTV HRAS,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046492,MMTV HRAS,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046493,MMTV HRAS,tumor,Class8Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.6,False
+GSM1046494,MMTV HRAS,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.67,True
+GSM1046495,MMTV HRAS,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.53,False
+GSM1046496,MMTV HRAS,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,LumB,0.53,False
+GSM1046497,MMTV HRAS,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.73,False
+GSM1046498,MMTV HRAS,tumor,Class8Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.4,False
+GSM1046700,MMTV Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.4,True
+GSM1046702,MMTV Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046704,MMTV Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046707,MMTV Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046710,MMTV Myc,tumor,Class8Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046714,MMTV Neu,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.6,False
+GSM1046717,MMTV Neu,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,Basal,0.53,True
+GSM1046720,MMTV PyMT,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False
+GSM1046723,MMTV PyMT,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.73,False
+GSM1046725,MMTV PyMT,tumor,PyMTEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046728,MMTV PyMT,tumor,PyMTEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.67,False
+GSM1046730,MMTV PyMT,tumor,PyMTEx,"genes, no model (shared)",0.0,0.0,0.995,0.005,Basal,0.995,LumA,0.53,False
+GSM1046733,MMTV PyMT,tumor,PyMTEx,"genes, no model (shared)",0.0,0.0,0.99,0.01,Basal,0.99,LumB,0.47,False
+GSM1046736,MMTV PyMT,tumor,PyMTEx,"genes, no model (shared)",0.0,0.0,0.998,0.002,Basal,0.998,LumA,0.53,False
+GSM1046738,MMTV PyMT,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046741,MMTV Wnt1,tumor,Wnt1-EarlyEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False
+GSM1046744,MMTV Wnt1,tumor,Wnt1-EarlyEx,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,Basal,0.47,True
+GSM1046747,MMTV Wnt1,tumor,Wnt1-LateEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046749,MMTV Wnt1,tumor,Wnt1-EarlyEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.73,True
+GSM1046752,MMTV Wnt1,tumor,Wnt1-EarlyEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.33,False
+GSM1046755,MMTV Wnt1,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046757,MMTV Neu,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,0.991,0.009,Basal,0.991,LumA,0.93,False
+GSM1046761,MMTV Neu,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,0.998,0.002,Basal,0.998,LumA,0.8,False
+GSM1046766,MMTV Neu,tumor,NeuEx,"genes, no model (shared)",0.0,0.0,0.987,0.013,Basal,0.987,LumA,0.6,False
+GSM1046769,MMTV Neu,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.67,False
+GSM1046774,MMTV PyMT,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.6,False
+GSM1046778,MMTV PyMT,tumor,unassigned,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.8,False
+GSM1046781,MMTV Wnt1,tumor,Wnt1-EarlyEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,1.0,True
+GSM1046784,MMTV Wnt1,tumor,Wnt1-EarlyEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.67,True
+GSM1046927,Mammary Normal Lactating,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.53,False
+GSM1046928,Mammary Normal Lactating,normal,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046929,Wap Myc,tumor,Class8Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.73,False
+GSM1046930,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,LumB,0.47,False
+GSM1046931,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.73,True
+GSM1046932,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.67,True
+GSM1046933,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.53,False
+GSM1046934,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.33,False
+GSM1046935,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.67,True
+GSM1046936,Wap Myc,tumor,MycEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.4,True
+GSM1046937,Rb,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumB,0.47,False
+GSM1046938,PIK3CA,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.93,True
+GSM1046939,PIK3CA,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,1.0,True
+GSM1046940,PIK3CA,tumor,Class8Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.67,False
+GSM1046941,PIK3CA,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False
+GSM1046942,PIK3CA,tumor,Normal-likeEx,"genes, no model (shared)",0.0,0.0,0.993,0.007,Basal,0.993,LumA,0.4,False
+GSM1046943,PIK3CA,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.53,True
+GSM1046944,PIK3CA,tumor,Squamous-likeEx,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046945,PIK3CA,tumor,Class14Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.67,False
+GSM1046946,PIK3CA,tumor,Class14Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.4,False
+GSM1046947,PIK3CA,tumor,Class14Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.67,False
+GSM1046948,PIK3CA,tumor,Class14Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.4,True
+GSM1046949,PIK3CA,tumor,Class14Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.67,False
+GSM1046950,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.53,False
+GSM1046951,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,Basal,0.4,True
+GSM1046952,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False
+GSM1046953,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,0.999,0.001,Basal,0.999,Basal,0.6,True
+GSM1046954,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.4,True
+GSM1046955,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,Basal,0.6,True
+GSM1046956,STAT1-/-,tumor,Stat1Ex,"genes, no model (shared)",0.0,0.0,1.0,0.0,Basal,1.0,LumA,0.47,False

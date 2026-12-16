@@ -1,0 +1,3 @@
+setting,macro_F1,auPR_LumA,auPR_LumB,auPR_Basal,auPR_Her2
+TranscriptFormer (all) | TCGA test,0.802,0.964,0.799,0.986,0.842
+TranscriptFormer (all) | METABRIC,0.493,0.822,0.626,0.87,0.523

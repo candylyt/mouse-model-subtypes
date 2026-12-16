@@ -15,3 +15,11 @@ __pycache__/
 
 # leftovers to delete by hand
 _to_delete/
+
+# TranscriptFormer: large inputs, embeddings and scratch live on Google Drive
+scripts/transcriptformer/inputs/
+scripts/transcriptformer/embeddings/
+scripts/transcriptformer/_tf_out/
+scripts/transcriptformer/cache/
+tf_data/
+*.h5ad

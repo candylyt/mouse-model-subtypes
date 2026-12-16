@@ -1,0 +1,7 @@
+{
+  "order": "random",
+  "L": 3000,
+  "assay": "unknown",
+  "cv_macro_F1": 0.835,
+  "reason": "best by > 1 SD"
+}

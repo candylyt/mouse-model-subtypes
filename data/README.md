@@ -2,10 +2,12 @@
 
 The data files are too large for GitHub (several are over 100 MB), so they are shared on Google Drive:
 
-**Google Drive folder: [ADD LINK HERE]** (sharing: anyone with the link can view)
+**Google Drive folder: <https://drive.google.com/drive/folders/10gpgeW5lvDaPzoUbByvGB2e4y7rSWCzu>** (sharing: anyone with the link can view)
 
-Download the folder and place its two sub-folders here, so the layout is `data/raw/...` and `data/processed/...`.
-To keep the data somewhere else, set `MMS_DATA_DIR=/path/to/data` before running the scripts.
+Download the folder and place `raw/` and `processed/` here, so the layout is `data/raw/...` and
+`data/processed/...`. To keep the data somewhere else, set `MMS_DATA_DIR=/path/to/data` before running the
+scripts. The Drive folder also has a `TranscriptFormer/` folder, which is only needed to re-run that arm
+without a GPU (see the last table below and `scripts/transcriptformer/README.md`).
 
 ## data/raw/ - inputs from public sources
 
@@ -29,3 +31,22 @@ Pfefferle et al. Table S1 is small and lives in `references/` in the repo.
 | `tcga_rank.csv`, `metabric_rank.csv`, `mouse_rank.csv` | Sally's preprocessing | rank-normalised versions (arm B) |
 | `tcga_split.csv` | `scripts/04_make_tcga_split.py` | 803 train / 142 test (stratified, seed 0) |
 | `selected_genes.csv` | `scripts/05_select_genes.py` | the 2,011 model genes |
+
+## TranscriptFormer/ - made by scripts/transcriptformer/
+
+Too large for git. Download only if you want to re-run notebooks 03 or 04 without repeating the GPU step.
+
+| File | Made by | Size | Contents |
+|---|---|---|---|
+| `inputs/{shared,all}_{tcga,metabric,mouse}_pseudocpm.h5ad` | notebook T1 | 247 MB | quantile-mapped pseudo-CPM profiles, the model's input before library-size rescaling |
+| `inputs/reference_profile_{shared,all}.npy` | notebook T1 | small | the TCGA training rank-to-CPM profile used for the quantile mapping |
+| `embeddings/{shared,all}_{tcga,metabric,mouse}.csv` | notebook T2 | 121 MB | samples x 2,048 frozen TF-Exemplar embeddings, mean of three gene orderings |
+| `logs/*.log`, `logs/progress_log.txt` | notebooks T1-T4 | 570 KB | the exact command line, model commit and settings of every inference run |
+| `cache/` | notebook T1 | 2 MB | cached BioMart / mygene symbol-to-Ensembl lookups |
+
+The small result tables and figures from this arm are in git, under `results/transcriptformer/` and
+`figures/transcriptformer/`. The marker-gene lists behind the tissue composition analysis are in git too,
+at `scripts/transcriptformer/signatures/composition_signatures.csv`.
+
+`shared` = the 10,352 one-to-one orthologs; `all` = every gene the model's vocabulary knows in each
+dataset, used only as a sensitivity check.

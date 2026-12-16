@@ -1,0 +1,6 @@
+,TranscriptFormer,"genes, no model",Centroid,LogReg,DANN
+TranscriptFormer,1.0,0.0,-0.01,0.07,-0.03
+"genes, no model",0.0,,0.0,0.0,0.0
+Centroid,-0.01,0.0,1.0,0.3,0.49
+LogReg,0.07,0.0,0.3,1.0,0.34
+DANN,-0.03,0.0,0.49,0.34,1.0

@@ -1,0 +1,97 @@
+method,P(class),score,spearman,p
+Centroid,LumA,adipocyte,0.71,1.925414951128239e-18
+Centroid,LumA,stromal,0.7,1.449889698455679e-17
+Centroid,LumA,epithelial,-0.38,4.4169457578323685e-05
+Centroid,LumA,immune,0.24,0.011430990462511342
+Centroid,LumB,adipocyte,-0.44,1.1500056310774436e-06
+Centroid,LumB,stromal,-0.34,0.0002703235712952433
+Centroid,LumB,epithelial,0.13,0.16517412268403578
+Centroid,LumB,immune,-0.0,0.959400999947837
+Centroid,Basal,adipocyte,-0.7,1.9332414276256208e-17
+Centroid,Basal,stromal,-0.72,6.02054822547562e-19
+Centroid,Basal,epithelial,0.43,2.8403370327020055e-06
+Centroid,Basal,immune,-0.3,0.0012458968460199464
+Centroid,Her2,adipocyte,-0.42,3.945139294057225e-06
+Centroid,Her2,stromal,-0.53,2.6085319190156284e-09
+Centroid,Her2,epithelial,0.5,2.7270769520453974e-08
+Centroid,Her2,immune,-0.03,0.7916603525431402
+LogReg,LumA,adipocyte,0.67,1.5407372109033234e-15
+LogReg,LumA,stromal,0.59,1.48429452336669e-11
+LogReg,LumA,epithelial,-0.17,0.07502354174573421
+LogReg,LumA,immune,0.27,0.004999982494280488
+LogReg,LumB,adipocyte,-0.57,8.366753214322533e-11
+LogReg,LumB,stromal,-0.44,1.3188963590522226e-06
+LogReg,LumB,epithelial,0.1,0.30047757035661327
+LogReg,LumB,immune,-0.15,0.11272179636610759
+LogReg,Basal,adipocyte,-0.71,3.753919685551329e-18
+LogReg,Basal,stromal,-0.74,1.733296341009548e-20
+LogReg,Basal,epithelial,0.32,0.0006554541989116634
+LogReg,Basal,immune,-0.4,1.6409323624518356e-05
+LogReg,Her2,adipocyte,-0.65,1.5915146785170387e-14
+LogReg,Her2,stromal,-0.8,6.005749233065333e-26
+LogReg,Her2,epithelial,0.45,8.468498494792085e-07
+LogReg,Her2,immune,-0.27,0.004171886624081729
+DANN,LumA,adipocyte,0.66,6.787118066264684e-15
+DANN,LumA,stromal,0.69,1.1729871323080911e-16
+DANN,LumA,epithelial,-0.34,0.0002269845081566406
+DANN,LumA,immune,0.34,0.0002468433233242701
+DANN,LumB,adipocyte,-0.27,0.004596072061860817
+DANN,LumB,stromal,-0.23,0.01583072443444331
+DANN,LumB,epithelial,0.22,0.01943354642642157
+DANN,LumB,immune,0.14,0.1451161142439976
+DANN,Basal,adipocyte,-0.39,2.8948750825069203e-05
+DANN,Basal,stromal,-0.52,4.634201028055717e-09
+DANN,Basal,epithelial,0.23,0.013882641644691114
+DANN,Basal,immune,-0.49,4.800206786548019e-08
+DANN,Her2,adipocyte,-0.34,0.00034379726995000654
+DANN,Her2,stromal,-0.13,0.1639403412035289
+DANN,Her2,epithelial,-0.02,0.856997751073427
+DANN,Her2,immune,0.06,0.5522431171947609
+MLP,LumA,adipocyte,0.75,4.430290652617123e-21
+MLP,LumA,stromal,0.74,3.841645734465936e-20
+MLP,LumA,epithelial,-0.33,0.00038404559813022944
+MLP,LumA,immune,0.3,0.0016185273098014415
+MLP,LumB,adipocyte,-0.69,7.579904784338239e-17
+MLP,LumB,stromal,-0.64,6.233757445216477e-14
+MLP,LumB,epithelial,0.34,0.00031452451004714265
+MLP,LumB,immune,-0.17,0.07414909881869823
+MLP,Basal,adipocyte,-0.64,5.955285063995437e-14
+MLP,Basal,stromal,-0.71,2.3462659171878462e-18
+MLP,Basal,epithelial,0.49,7.506027798120684e-08
+MLP,Basal,immune,-0.36,9.3139369439791e-05
+MLP,Her2,adipocyte,-0.63,1.5852335888824537e-13
+MLP,Her2,stromal,-0.79,1.9842050078661163e-24
+MLP,Her2,epithelial,0.56,2.05943877133403e-10
+MLP,Her2,immune,-0.29,0.0017857112042081525
+TranscriptFormer,LumA,adipocyte,0.12,0.21372677261931455
+TranscriptFormer,LumA,stromal,0.11,0.23499634181362655
+TranscriptFormer,LumA,epithelial,0.22,0.0230999377694155
+TranscriptFormer,LumA,immune,0.33,0.0004975317019584297
+TranscriptFormer,LumB,adipocyte,-0.5,2.2911186329906315e-08
+TranscriptFormer,LumB,stromal,-0.53,2.8024973696891156e-09
+TranscriptFormer,LumB,epithelial,0.37,7.628085063367208e-05
+TranscriptFormer,LumB,immune,-0.01,0.8854445183136442
+TranscriptFormer,Basal,adipocyte,0.39,2.4194780285318806e-05
+TranscriptFormer,Basal,stromal,0.52,4.145350951199075e-09
+TranscriptFormer,Basal,epithelial,-0.28,0.0029484111569918698
+TranscriptFormer,Basal,immune,0.01,0.9033725950631423
+TranscriptFormer,Her2,adipocyte,0.22,0.01817269614459426
+TranscriptFormer,Her2,stromal,0.06,0.548005658417779
+TranscriptFormer,Her2,epithelial,-0.02,0.8691832066778528
+TranscriptFormer,Her2,immune,-0.03,0.7856235847482734
+TranscriptFormer (standardised),LumA,adipocyte,0.57,6.156695820047674e-11
+TranscriptFormer (standardised),LumA,stromal,0.51,1.2611896547375071e-08
+TranscriptFormer (standardised),LumA,epithelial,-0.08,0.39374918124767255
+TranscriptFormer (standardised),LumA,immune,0.29,0.0022904916720771144
+TranscriptFormer (standardised),LumB,adipocyte,-0.6,4.034579230306875e-12
+TranscriptFormer (standardised),LumB,stromal,-0.55,4.480839563801974e-10
+TranscriptFormer (standardised),LumB,epithelial,0.11,0.24144327067768642
+TranscriptFormer (standardised),LumB,immune,-0.29,0.0022346503742858887
+TranscriptFormer (standardised),Basal,adipocyte,0.01,0.8960352239041296
+TranscriptFormer (standardised),Basal,stromal,0.21,0.028853026363611825
+TranscriptFormer (standardised),Basal,epithelial,-0.34,0.00030556586831791236
+TranscriptFormer (standardised),Basal,immune,-0.27,0.004421639745245454
+TranscriptFormer (standardised),Her2,adipocyte,0.07,0.44528818712291834
+TranscriptFormer (standardised),Her2,stromal,-0.03,0.7194566201489351
+TranscriptFormer (standardised),Her2,epithelial,-0.05,0.6181471867834061
+TranscriptFormer (standardised),Her2,immune,-0.11,0.2406309187071819

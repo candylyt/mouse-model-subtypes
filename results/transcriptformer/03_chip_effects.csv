@@ -1,0 +1,3 @@
+features,platform predictable from embedding (balanced acc),chance,Cramér's V: call vs platform,Cramér's V: call vs mouse model
+TranscriptFormer (shared),0.92,0.25,0.55,0.58
+"genes, no model (shared)",0.92,0.25,,
